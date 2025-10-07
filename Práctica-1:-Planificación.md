@@ -64,7 +64,7 @@ Identificamos una larga lista de requisitos que siguen esta plantilla, para los 
 
 17. Como usuario quiero tener acceso a un resumen anual de mi actividad en la aplicación para poder compartirlo con mis amigos.
 
-18. Como usuario quiero tener opciones de compra digital y física para adaptarse a mis necesidades y gustos.
+18. Como usuario quiero tener opciones de compra digital y física para que se adapten a mis necesidades y gustos.
 
 **Artista**
 
@@ -84,7 +84,7 @@ Identificamos una larga lista de requisitos que siguen esta plantilla, para los 
 
 26. Como artista quiero poder añadir artistas invitados en mis álbumes para realizar colaboraciones con ellos.
 
-27. Como artista quiero poder borrar trabajos de la web para eliminar los que me parezcan obsoletos o que no cumplen con mis requisitos de calidad.
+27. Como artista quiero poder borrar trabajos de la web para eliminar los que me parezcan obsoletos o que no cumplen con los requisitos de calidad.
 
 28. Como artista quiero acceder y modificar mi información personal para actualizarla asiduamente.
 
@@ -114,9 +114,9 @@ Identificamos una larga lista de requisitos que siguen esta plantilla, para los 
 
 40. Como administrador quiero visualizar el stock restante de cada producto para poder reponerlo de la manera más rápida posible.
 
-41. Como administrador quiero poder ver qué cuántos usuarios premium hay para entender las tendencias de uso de la web.
+41. Como administrador quiero poder ver cuántos usuarios premium hay para entender las tendencias de uso de la web.
 
-42. Como administrador quiero borrar un producto de merchandising si ya no tiene demanda, para que no ocupe espacio nuestros almacenes.
+42. Como administrador quiero borrar un producto de merchandising si ya no tiene demanda, para que no ocupe espacio en nuestros almacenes.
 
 43. Como administrador quiero poder publicar noticias para mantener a los usuarios entretenidos e informados.
 
@@ -144,6 +144,30 @@ Para desarrollar nuestro trabajo emplearemos la metodología Scrum, adaptada a n
 
 
 ## Definición del proceso de desarrollo
+
+Nuestro proceso de desarrollo seguirá un flujo semana a semana, aprovechando los roles y acuerdos iniciales del equipo:
+
+* **Planificación del sprint** A excepción de estas primeras semanas de planificación general del proyecto, se seguirá el siguiente proceso:
+  * Cada miércoles, revisamos el backlog y decidimos si vamos a seguir la planificación de historias de usuario establecida.
+  * Asignamos las tareas según los roles y la disponibilidad de cada miembro. 
+
+* **Desarrollo y seguimiento**
+  * Cada miembro trabaja en sus tareas asignadas.
+  * Los lunes y viernes hacemos reuniones cortas de seguimiento (daily), contamos avances y problemas, y damos feedback.
+  * Si alguien no puede cumplir su tarea, se redistribuye el trabajo entre el equipo según lo acordado.
+
+* **Integración y control**
+  * De manera ideal, el _DevOps_ se encarga de que todo lo desarrollado se integre y funcione correctamente. aunque cualquier miembro se podrá encargar de ello si así es necesario.
+  * Se aplican revisiones de calidad y pruebas básicas para asegurar que el producto sigue siendo funcional y seguro.
+
+* **Revisión y cierre del sprint**
+  * Al final de la semana, se revisa todo lo hecho, se pone en común una vez más y se anotan mejoras.
+  * Se recoge feedback y se decide qué se ajusta para el siguiente sprint.
+
+* **Retrospectiva**
+  * Se analizan problemas, errores o retrasos.
+  * Se aplican mejoras en la organización, comunicación o reparto de tareas según los acuerdos iniciales del equipo.
+
 
 ## Cálculo del esfuerzo del esquipo
 
@@ -198,7 +222,6 @@ Para desarrollar nuestro trabajo emplearemos la metodología Scrum, adaptada a n
 | Como administrador quiero borrar un producto de merchandising si ya no tiene demanda, para que no ocupe espacio nuestros almacenes. | Should |
 | Como administrador quiero poder publicar noticias para mantener a los usuarios entretenidos e informados. | Must |
 | Como administrador quiero acceder a las noticias menos influyentes para poder borrarlas. | Must |
-
 
 ## Estimación de los requisitos
 
