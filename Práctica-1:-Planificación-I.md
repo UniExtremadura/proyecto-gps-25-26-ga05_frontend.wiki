@@ -1,3 +1,5 @@
+# Definiciones iniciales
+
 ## Definición de la empresa de desarrollo de software
 
 Nuestro equipo, integrado por cinco ingenieros informáticos, vertirá sus esfuerzos en la creación de una página web ambientada en la venta y reproducción de productos musicales. Esta página recibirá el nombre de UnderSounds. La página web “Bandcamp” será usada como referencia para la realización del proyecto e implementación del mismo.
