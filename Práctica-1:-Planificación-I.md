@@ -2,13 +2,17 @@
 
 ## Definición de la empresa de desarrollo de software
 
-Nuestro equipo, integrado por cinco ingenieros informáticos, vertirá sus esfuerzos en la creación de una página web ambientada en la venta y reproducción de productos musicales. Esta página recibirá el nombre de UnderSounds. La página web “Bandcamp” será usada como referencia para la realización del proyecto e implementación del mismo.
+Somos el equipo de desarrollo de Undersounds, una pequeña _startup_ fundada por un equipo de cinco ingenieros informáticos apasionados por el desarrollo web y la cultura musical. Queremos crear una plataforma de música online inspirada en webs como Bandcamp, con un enfoque en la creación de comunidades de usuarios y la visibilización de artistas _indies_.
+
+Nuestra propuesta se basa en un par de ideas fundamentales:
+* Buscamos darle al **artista** la mayor cantidad de control y transparencia posible. Ellos serán los que decidan cómo, cuándo y a qué precio distribuir su trabajo, y además verán cómo obtendrán un porcentaje por venta mucho más alto al de otras plataformas.
+* Ofreceremos a los **oyentes** una experiencia de interesante y fresca, con una alta calidad de sonido y una interfaz adaptada a las necesidades de cada usuario.
 
 ## Definición del equipo de trabajo
 
-Nuestro equipo tomará los **5 roles típicos** de un proyecto desarrollado con metodología SCRUM: _Product Owner_, _Tech Leader_, _Developers_, _DevOps_ y _Scrum Master_.
+Nuestro equipo tomará los **5 roles típicos** de un proyecto desarrollado con metodología SCRUM: _Product Owner_, _Tech Leader_, _Developer_, _DevOps_ y _SCRUM Master_.
 
-**Nota:** Dado que estamos en un entorno académico y no en un proyecto profesional real, el reparto de tareas puede ser flexible. Esto significa que, en caso de que haya demasiada o poca carga de trabajo, indisponibilidad o imposibilidad de la realización de tareas por alguno de los miembros relativos al grupo, o cualquier otro motivo; algunas tareas podrían ser asumidas por un rol distinto que las realizaría en un entorno profesional. Esto nos permite mantener la dinámica de trabajo y cumplir con los objetivos del proyecto dentro de los plazos establecidos.
+**Nota:** _Dado que estamos en un entorno académico y no en un proyecto profesional real, el reparto de tareas puede ser flexible. Esto significa que, en caso de que haya demasiada o poca carga de trabajo, indisponibilidad o imposibilidad de la realización de tareas por alguno de los miembros relativos al grupo, o cualquier otro motivo, algunas tareas podrían ser asumidas por un rol distinto que las realizaría en un entorno profesional. Esto nos permite mantener la dinámica de trabajo y cumplir con los objetivos del proyecto dentro de los plazos establecidos._
 
 | **Integrante** | **Rol** |
 |----------------|---------|
