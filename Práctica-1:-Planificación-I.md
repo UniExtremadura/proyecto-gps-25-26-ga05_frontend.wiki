@@ -1,4 +1,4 @@
-# Definiciones iniciales
+> Definiciones iniciales
 
 ## Definición de la empresa de desarrollo de software
 
