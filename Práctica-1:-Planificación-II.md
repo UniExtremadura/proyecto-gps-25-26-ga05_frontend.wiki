@@ -44,5 +44,5 @@ Nuestro proceso de desarrollo seguirá un flujo semana a semana, aprovechando lo
   * Se aplican mejoras en la organización, comunicación o reparto de tareas según los acuerdos iniciales del equipo.
 
 
-## Cálculo del esfuerzo del esquipo
+## Cálculo del esfuerzo del equipo
 
