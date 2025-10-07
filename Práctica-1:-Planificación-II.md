@@ -1,3 +1,5 @@
+# Proceso de desarrollo y esfuerzo del equipo
+
 ## Identificación del modelo de proceso de desarrollo a seguir
 
 Para desarrollar nuestro trabajo emplearemos la metodología Scrum, adaptada a nuestro contexto y a los acuerdos iniciales del equipo.
