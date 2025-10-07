@@ -1,4 +1,4 @@
-# Proceso de desarrollo y esfuerzo del equipo
+> Proceso de desarrollo y esfuerzo del equipo
 
 ## Identificación del modelo de proceso de desarrollo a seguir
 
