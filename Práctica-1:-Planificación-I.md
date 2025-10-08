@@ -30,6 +30,8 @@ Nuestro equipo tomará los **5 roles típicos** de un proyecto desarrollado con 
 
 ## Definición de la idea o producto a desarrollar
 
-El objetivo principal de la web será que cualquier usuario pueda adquirir, escuchar o publicar música y otros proyectos o productos relacionados (como merchandising), ver noticias relcionadas o a cualquier artista que sea de su interés y descubrir trabajos y obras que no conocía anteriormente. 
+El objetivo principal de la web será que cualquier usuario pueda adquirir, escuchar o publicar música y otros proyectos o productos relacionados (como merchandising), ver noticias relcionadas o a cualquier artista que sea de su interés y descubrir trabajos y obras que no conocía anteriormente. A estos efectos, la idea es desarrollar una plataforma similar a la ya existente **[Bandcamp](https://bandcamp.com/)**.
 
 Habrá distintos roles dentro de la web: **usuario normal o premium**, distinguiéndose en que el segundo tendrá acceso a varias funcionalidades adicionales a cambio de una mensualidad; **artista**, que podrá compartir sus proyectos musicales y productos varios; y **administrador**, que controlará determinadas funcionalidades y espacios de la web para comprobar el buen funcionamiento de la misma y el cumplimiento de la normativa.
+
+Como el desarrollo de esta aplicación se llevará a cabo conjuntamente con la asignatura de ASEE, la propuesta implica la implementación de una arquitectura de tres microservicios: _usuarios_, _contenido_ y _estadísticas_. Esto hará que el producto final sea fácilmente escalable en entornos empresariales y, por tanto, con un rendimiento excelente en situaciones de alta carga de usuarios.
