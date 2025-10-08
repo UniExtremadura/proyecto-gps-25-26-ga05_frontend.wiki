@@ -102,7 +102,7 @@ Identificamos una larga lista de requisitos que siguen esta plantilla, para los 
 
 44. Como administrador quiero acceder a las noticias menos influyentes para poder borrarlas.
 
-## Priorización y Estimación de Requisitos
+## Priorización y Estimación de Requisitos. Estimación del proyecto
 
 Para la priorizar las historias de usuario, se ha seguido la métrica _MoSCoW_:
 * **Must:** Imprescindible.
