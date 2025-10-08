@@ -104,13 +104,15 @@ Identificamos una larga lista de requisitos que siguen esta plantilla, para los 
 
 ## Priorización y Estimación de Requisitos
 
-Para la priorizar las historias de usuario, se ha seguido la métrica MoSCoW:
+Para la priorizar las historias de usuario, se ha seguido la métrica _MoSCoW_:
 * **Must:** Imprescindible.
 * **Should:** Debería tenerlo.
 * **Could:** Podría tenerlo.
 * **Won't:** No lo tendrá por ahora.
 
-| Historia de usuario | Prioridad (MoSCoW) | Estimación Planning Poker |
+Por otra parte, el proceso de estimación se ha llevado a cabo utilizando _Planning Poker_, una técnica de planificación gamificada muy usada en SCRUM. Se ha tenido en cuenta un mazo típico de _Planning Poker_: 0, 1/2, 1, 2, 3, 5, 8, 13, 20, 40, 100.
+
+| Historia de usuario | Prioridad (MoSCoW) | Estimación (Planning Poker) |
 |---------------------|-------------------|--------------------------|
 | **USUARIO** | | |
 | 1. Como usuario, quiero registrarme con email o redes sociales, para acceder rápidamente a la plataforma. | Must | 2 |
