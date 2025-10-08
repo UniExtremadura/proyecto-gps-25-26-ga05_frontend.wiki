@@ -104,6 +104,12 @@ Identificamos una larga lista de requisitos que siguen esta plantilla, para los 
 
 ## Priorización y Estimación de Requisitos
 
+Para la priorizar las historias de usuario, se ha seguido la métrica MoSCoW:
+* **Must:** Imprescindible.
+* **Should:** Debería tenerlo.
+* **Could:** Podría tenerlo.
+* **Won't:** No lo tendrá por ahora.
+
 | Historia de usuario | Prioridad (MoSCoW) | Estimación Planning Poker |
 |---------------------|-------------------|--------------------------|
 | **USUARIO** | | |
