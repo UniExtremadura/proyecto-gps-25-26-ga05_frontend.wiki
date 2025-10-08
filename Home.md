@@ -1,4 +1,4 @@
-<img width="451" height="152" alt="image" src="https://github.com/user-attachments/assets/4386cbb8-96a6-4a43-a174-e2ddfc686169" />
+<img width="710" height="200" alt="undersounds" src="https://github.com/user-attachments/assets/257148a7-6477-49c4-bd95-963cf1466360" />
 
 ¡Bienvenido a nuestro proyecto! Somos: 
 * Lucas Méndez Fernández
