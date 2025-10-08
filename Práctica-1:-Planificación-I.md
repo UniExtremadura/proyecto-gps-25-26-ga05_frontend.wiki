@@ -12,6 +12,12 @@ Nuestra propuesta se basa en un par de ideas fundamentales:
 
 Nuestro equipo tomará los **5 roles típicos** de un proyecto desarrollado con metodología SCRUM: _Product Owner_, _Tech Leader_, _Developer_, _DevOps_ y _SCRUM Master_.
 
+* **Product Owner:** Define la visión del producto,, prioriza el trabajo y maximiza el valor de cada entrega de las prácticas.
+* **Tech Lead:** Define la arquitectura, toma decisiones técnicas y garantiza la calidad del código.
+* **Developer:** Implementa funcionalidades, escribe código y realiza pruebas (aunnque estas tareas también las llevarán a cabo los demás roles).
+* **DevOps:** Trabaja con la infraestructura, automatiza despliegues y asegura la calidad del software mediante pruebas.
+* **SCRUM Master:** Facilita y gestiona el proceso SCRUM, elimina impedimentos y promueve la mejora continua en cada sprint.
+
 **Nota:** _Dado que estamos en un entorno académico y no en un proyecto profesional real, el reparto de tareas puede ser flexible. Esto significa que, en caso de que haya demasiada o poca carga de trabajo, indisponibilidad o imposibilidad de la realización de tareas por alguno de los miembros relativos al grupo, o cualquier otro motivo, algunas tareas podrían ser asumidas por un rol distinto que las realizaría en un entorno profesional. Esto nos permite mantener la dinámica de trabajo y cumplir con los objetivos del proyecto dentro de los plazos establecidos._
 
 | **Integrante** | **Rol** |
