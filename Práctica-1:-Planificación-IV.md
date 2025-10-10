@@ -8,3 +8,10 @@ Para desarrollar la planificación, se ha utilizado el software gratuito [Projec
 
 
 ## Cálculo del coste del proyecto
+
+Hemos calculado el coste del proyecto teniendo en cuenta las horas trabajadas a la semana y los costes por hora de cada integrante del grupo, que serían:
+**Product Owner: 23 €/h**: 690
+Scrum Master: 21 €/h: 630
+Tech Leader: 23 €/h: 517,5
+DevOps: 18 €/h: 675
+Developer: 16 €/h: 360
