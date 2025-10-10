@@ -6,7 +6,7 @@ Para desarrollar la planificación, se ha utilizado el software gratuito [Projec
 
 <img width="512" height="384" alt="image" src="https://github.com/user-attachments/assets/52781c4a-44f6-43c0-b1a8-d5b9d18596bd" />
 
-<img width="1600" height="866" alt="image" src="https://github.com/user-attachments/assets/877a3afb-3d71-4c2d-8e5c-20193dfb81c1" />
+<img width="1600" height="433" alt="image" src="https://github.com/user-attachments/assets/877a3afb-3d71-4c2d-8e5c-20193dfb81c1" />
 
 
 ## Cálculo del coste del proyecto
