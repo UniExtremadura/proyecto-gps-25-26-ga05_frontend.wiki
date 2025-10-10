@@ -104,7 +104,7 @@ Identificamos una larga lista de requisitos que siguen esta plantilla, para los 
 
 ## Relaciones de las historias de usuario
 Los siguientes requisitos tienen una relación entre sí:
-*Creación de listas de reproducciones relacionadas con gusto y recomendaciones(R6, R7 y R11). Estos requisitos están relacionados con la creación de listas de reproducciones para el usuario.
+* **Creación de listas de reproducciones relacionadas con gusto y recomendaciones(R6, R7 y R11)**. Estos requisitos están relacionados con la creación de listas de reproducciones para el usuario.
 *Noticias publicadas por los administradores(R12, R43 y R44). Estos requisitos están relacionados ya que el usuario va a querer ver las noticias y los administradores son los encargados de manejar las mismas.
 *Promover álbumes en redes sociales(R13,  R29 y R32). Estos requisitos están relacionados ya que el R13 quiere compartir las canciones que él escucha y el R29 Y R32 es para promover sus canciones.
 *Filtros de música(R4, R5 y R6). Estos requisitos están relacionados ya que todos están relacionados con la filtración de música, ya sea por artista género o por las que más le gustan al usuario.
