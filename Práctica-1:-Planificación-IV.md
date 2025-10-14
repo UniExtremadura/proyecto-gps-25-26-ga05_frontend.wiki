@@ -10,6 +10,7 @@ Para desarrollar la planificación, se ha utilizado el software gratuito [Projec
 ## Cálculo del coste del proyecto
 
 <img width="1096" height="111" alt="image" src="https://github.com/user-attachments/assets/f35b7aa4-a7b9-4a3c-99da-a728361eab31" />
+
 Utilizando el botón **RBS** dentro de la pestaña **Recursos**, _Projectlibre_ muestra la siguiente estimación de costes:
 * Product Owner (Lucas): 23 €/h: **602,60€**
 * Scrum Master (David): 21 €/h: **614,95€**
