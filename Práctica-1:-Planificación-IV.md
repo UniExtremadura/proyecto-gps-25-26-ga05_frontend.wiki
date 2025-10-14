@@ -9,9 +9,10 @@ Para desarrollar la planificación, se ha utilizado el software gratuito [Projec
 
 ## Cálculo del coste del proyecto
 
-Hemos calculado el coste del proyecto teniendo en cuenta las horas trabajadas a la semana y los costes por hora de cada integrante del grupo, suponiendo que el proyecto se dividirá en 3 sprints de 1 semana (5 días de trabajo) cada uno, los costes totales serían:
-* Product Owner (Lucas): 23 €/h: **690€**
-* Scrum Master (David): 21 €/h: **630€**
-* Tech Leader (Adrián): 23 €/h: **517,5€**
-* DevOps (Gabriel): 18 €/h: **675€**
-* Developer (Pablo): 16 €/h: **360€**
+<img width="1096" height="111" alt="image" src="https://github.com/user-attachments/assets/f35b7aa4-a7b9-4a3c-99da-a728361eab31" />
+Utilizando el botón **RBS** dentro de la pestaña **Recursos**, _Projectlibre_ muestra la siguiente estimación de costes:
+* Product Owner (Lucas): 23 €/h: **602,60€**
+* Scrum Master (David): 21 €/h: **614,95€**
+* Tech Leader (Adrián): 23 €/h: **616,02€**
+* DevOps (Gabriel): 18 €/h: **627,60€**
+* Developer (Pablo): 16 €/h: **445,86€**
