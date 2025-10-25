@@ -51,8 +51,8 @@ Esta tabla contiene las horas-esfuerzo disponibles diarias. El cálculo es reali
 
 | **Integrantes** | **Horas por día** | **Otros Proyectos** | **Tiempo Personal** | **Actividades SCRUM** | **Horas-Esfuerzo Disponible** |
 |----------------|---------|-------|-------|-------|-------|
-| Lucas | _13_ | _7,5_ | _2,5_ | _1_ | _2_ |
-| Gabriel | _13_ | _7,5_ | _2_ | _1_ | _2,5_ |
-| David | _13_ | _8_ | _2_ | _1_ | _2_ |
-| Pablo | _13_ | _8_ | _2,5_ | _1_ | _1,5_ |
-| Adrián | _13_ | _7,5_ | _3_ | _1_ | _1,5_ |
+| Lucas | _13_ | _7,5_ | _2_ | _1,5_ | _2_ |
+| Gabriel | _13_ | _7,5_ | _2_ | _1,5_ | _2_ |
+| David | _13_ | _8_ | _2_ | _1,5_ | _1,5_ |
+| Pablo | _13_ | _8_ | _2_ | _1,5_ | _1,5_ |
+| Adrián | _13_ | _7,5_ | _2,5_ | _1,5_ | _1,5_ |
