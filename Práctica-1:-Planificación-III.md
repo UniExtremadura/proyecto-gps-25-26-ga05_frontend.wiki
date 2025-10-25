@@ -117,7 +117,8 @@ Los siguientes requisitos tienen una relación entre sí:
 
 ## Dependencias entre historias de usuario
 
-* **HU 1 -> Casi todo el sistema (HU 2, HU 3, HU 6, HU 7, etc.)** Sin registro no hay usuarios, artistas ni personalización.
+* **HU 1 -> Casi todo el sistema (HU 2, HU 3, HU 6, HU 7, etc.)** 
+Sin registro no hay usuarios, artistas ni personalización.
 
 ## Priorización y Estimación de Requisitos. Estimación del proyecto
 
