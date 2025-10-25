@@ -118,7 +118,12 @@ Los siguientes requisitos tienen una relación entre sí:
 ## Dependencias entre historias de usuario
 
 * **HU 1 -> Casi todo el sistema (HU 2, HU 3, HU 6, HU 7, etc.):** Sin registro no hay usuarios, artistas ni personalización.
-* **US19 → US20 → US21 → US25 → US26**
+* **HU 19 -> HU 20 -> HU 21 -> HU 25 -> HU 26:** Flujo básico de la funcionalidad del artista.
+* **HU 4 -> HU 5:** Si no existe la búsqueda, no se pueden aplicar filtros.
+* **HU 2 -> HU 9 -> HU 3:** Flujo básico de la funcionalidad de compra.
+* **HU 5 -> HU 7:** Los favoritos y las playlists se implementan de forma similar.
+* **HU 14 -> HU 31 -> HU 39:** Flujo básico de la funcionalidad de foro.
+* **HU 12 -> HU 43 -> HU 44:** Sistema de noticias completo.
 
 ## Priorización y Estimación de Requisitos. Estimación del proyecto
 
