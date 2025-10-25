@@ -13,6 +13,6 @@ Para desarrollar la planificación, se ha utilizado el software gratuito [Projec
 Utilizando el botón **RBS** dentro de la pestaña **Recursos**, _Projectlibre_ muestra la siguiente estimación de costes:
 * Product Owner (Lucas): 23 €/h: **345,00 €**
 * Scrum Master (David): 21 €/h: **273,00€**
-* Tech Leader (Adrián): 23 €/h: ** 345,00€**
+* Tech Leader (Adrián): 23 €/h: **345,00€**
 * DevOps (Gabriel): 18 €/h: **288,00€**
 * Developer (Pablo): 16 €/h: **216,00€**
