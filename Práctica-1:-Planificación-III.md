@@ -104,16 +104,20 @@ Identificamos una larga lista de requisitos que siguen esta plantilla, para los 
 
 ## Relaciones de las historias de usuario
 Los siguientes requisitos tienen una relación entre sí:
-* **Creación de listas de reproducciones relacionadas con gusto y recomendaciones(R6, R7 y R11).** Estos requisitos están relacionados con la creación de listas de reproducciones para el usuario.
-* **Noticias publicadas por los administradores(R12, R43 y R44).** Estos requisitos están relacionados ya que el usuario va a querer ver las noticias y los administradores son los encargados de manejar las mismas.
-* **Promover álbumes en redes sociales(R13,  R29 y R32).** Estos requisitos están relacionados ya que el R13 quiere compartir las canciones que él escucha y el R29 Y R32 es para promover sus canciones.
-* **Filtros de música(R4, R5 y R6).** Estos requisitos están relacionados ya que todos están relacionados con la filtración de música, ya sea por artista género o por las que más le gustan al usuario.
-* **Usuarios premium(R15, R37 y R41).** Estos requisitos están relacionados ya que todos tiene que ver con el tipo de usuario Premium , el usuario que quiere poder probarlos un mes y el administrador que es el encargado de revisar los usuarios Premium y hacer una estadística anual de los suscritos.
-* **Colaboraciones(R20, R22 y R26).** Estos requisitos están relacionados con las colaboraciones ya que puedes modificar un álbum si se te ha olvidado meter a un artista invitado y puedes crear un álbum con artista invitados en sus canciones.
-* **Eliminación de contenido(R27 y R35).** Estos requisitos están relacionados ya que el contenido puede ser borrado tanto por el artista que lo ha subido como por el administrador si lo ve contenido inapropiado.
-* **Registro y gestión de perfiles(R1, R19, R28 y R36).** Estos requisitos están relacionados ya que un usuario puede iniciar sesión con su correo, un artista puede crear un perfil y modificarlo y el administrador puede borrar cualquiera de las cuentas si tiene contenido ofensivo o inapropiado.
-* **Compras y stock(R2, R3, R9, R18, R21, R40 y R42).** Estos requisitos están relacionados con las compras ya sea modificaciones de productos subidos o recién creados. También el control de stock de cada producto.
-* **Comunidad del artista(R14, R31, R38 y R39).** Estos requisitos están relacionados con las comunidades ya sea que un artistas puede ver los comentarios de su comunidad y publicar contenido como que un usuario pueda escribir en el foro de un artista. Además, los administradores pueden gestionar los comentarios de cada comunidad.
+* **Creación de listas de reproducciones relacionadas con gusto y recomendaciones(HU 6, HU 7 y HU 11).** Estos requisitos están relacionados con la creación de listas de reproducciones para el usuario.
+* **Noticias publicadas por los administradores(HU 12, HU 43 y HU 44).** Estos requisitos están relacionados ya que el usuario va a querer ver las noticias y los administradores son los encargados de manejar las mismas.
+* **Promover álbumes en redes sociales(HU 13,  HU 29 y HU 32).** Estos requisitos están relacionados ya que el R13 quiere compartir las canciones que él escucha y el HU 29 Y HU 32 es para promover sus canciones.
+* **Filtros de música(HU 4, HU 5 y HU 6).** Estos requisitos están relacionados ya que todos están relacionados con la filtración de música, ya sea por artista género o por las que más le gustan al usuario.
+* **Usuarios premium(HU 15, HU 37 y HU 41).** Estos requisitos están relacionados ya que todos tiene que ver con el tipo de usuario Premium , el usuario que quiere poder probarlos un mes y el administrador que es el encargado de revisar los usuarios Premium y hacer una estadística anual de los suscritos.
+* **Colaboraciones(HU 20, HU 22 y HU 26).** Estos requisitos están relacionados con las colaboraciones ya que puedes modificar un álbum si se te ha olvidado meter a un artista invitado y puedes crear un álbum con artista invitados en sus canciones.
+* **Eliminación de contenido(HU 27 y HU 35).** Estos requisitos están relacionados ya que el contenido puede ser borrado tanto por el artista que lo ha subido como por el administrador si lo ve contenido inapropiado.
+* **Registro y gestión de perfiles(HU 1, HU 19, HU 28 y HU 36).** Estos requisitos están relacionados ya que un usuario puede iniciar sesión con su correo, un artista puede crear un perfil y modificarlo y el administrador puede borrar cualquiera de las cuentas si tiene contenido ofensivo o inapropiado.
+* **Compras y stock(HU 2, HU 3, HU 9, HU 18, HU 21, HU 40 y HU 42).** Estos requisitos están relacionados con las compras ya sea modificaciones de productos subidos o recién creados. También el control de stock de cada producto.
+* **Comunidad del artista(HU 14, HU 31, HU 38 y HU 39).** Estos requisitos están relacionados con las comunidades ya sea que un artistas puede ver los comentarios de su comunidad y publicar contenido como que un usuario pueda escribir en el foro de un artista. Además, los administradores pueden gestionar los comentarios de cada comunidad.
+
+## Dependencias entre historias de usuario
+
+* **HU 1 -> Casi todo el sistema (HU 2, HU 3, HU 6, HU 7, etc.)** Sin registro no hay usuarios, artistas ni personalización.
 
 ## Priorización y Estimación de Requisitos. Estimación del proyecto
 
