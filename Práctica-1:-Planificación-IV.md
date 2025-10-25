@@ -2,9 +2,10 @@
 
 ## Definición de la planificación, adaptada al proceso de desarrollo a seguir
 
-Para desarrollar la planificación, se ha utilizado el software gratuito [Projectlibre](https://www.projectlibre.com/).
-
-<img width="1600" height="433" alt="image" src="https://github.com/user-attachments/assets/877a3afb-3d71-4c2d-8e5c-20193dfb81c1" />
+Para desarrollar la planificación, se ha utilizado el software gratuito [Projectlibre](https://www.projectlibre.com/). Aunque este programa es capaz de soportar múltiples funcionalidades en un mismo proyecto, se ha optado por dividir la entrega en tres ficheros diferentes:
+* `EPICAS.pod`: Este archivo contiene todas las historias de usuario organizadas bajo las épicas _EP 1. Contenido_, _EP 2. Usuario_ y _EP3. Estadísticas_. Incluye la duración estimada de las historias, pero no hace referencia a su fecha de realización ni a su responsable.
+* `SPRINTS.pod`: Este archivo contiene todas las historias de usuario organizadas bajo los sprints _SPR1_, _SPR2_ y _SPR3_. Incluye además la duración estimada de cada historia y sus responsables, pero la estimación temporal solamente se hace a nivel de semana (la duración de cada sprint). Se también incluyen las dependencias entre historias de usuario.
+* `ZOOM_SPR1.pod`: Este archivo contiene una vista detallada del desarrollo de las historias de usuario del primer sprint. Desarrolla todos los aspectos relevantes de las historias y las tareas que las componen: duración, fecha concreta y responsable. Se también incluyen las dependencias entre historias de usuario.
 
 
 ## Cálculo del coste del proyecto
