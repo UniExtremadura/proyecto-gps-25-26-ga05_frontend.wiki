@@ -1,5 +1,6 @@
 ## Acta 1ª Práctica
 **Fecha:**  24 de septiembre de 2025
+
 **Participantes:**
 *	Lucas Méndez Fernández
 *	Pablo Fernández Rollán
@@ -28,7 +29,8 @@
 * Planear implementación del proyecto
 
 ## Acta 2ª Práctica
-**Fecha:**  24 de septiembre de 2025
+**Fecha:**  1 de octubre de 2025
+
 **Participantes:**
 *	Lucas Méndez Fernández
 *	Pablo Fernández Rollán
@@ -36,7 +38,29 @@
 *	David Blanco Miranda
 *	Adrián Benítez Merino
 
-**Objetivos:** Propuesta inicial del proyecto y organización general del grupo y sus normas.
+**Objetivos:** Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo del equipo. Comienzo de la realización del project en ProjectLibre. 
+
+**Temas de debate:**
+
+**Hora:** 9:30
+
+**Elemento:** Reunión
+
+**Presentador:** David Blanco Miranda
+
+----------------------------------------------------
+
+**Temas de debate:**
+
+**Hora:** 9:40
+
+**Elemento:** Excel
+
+**Presentador:** David Blanco Miranda
+
+**Notas:**
+* Crear tabla de estimación de esfuerzo para cada rol.
+* Precisar lo máximo posible para evitar cambios próximos.
 
 **Temas de debate:**
 
