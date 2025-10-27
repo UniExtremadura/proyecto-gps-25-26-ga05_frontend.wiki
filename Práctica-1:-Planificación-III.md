@@ -184,3 +184,23 @@ Por otra parte, el proceso de estimación se ha llevado a cabo utilizando _Plann
 | 42. Como administrador quiero borrar un producto de merchandising si ya no tiene demanda, para que no ocupe espacio nuestros almacenes. | Should | 2 | 2-3h |
 | 43. Como administrador quiero poder publicar noticias para mantener a los usuarios entretenidos e informados. | Must | 5 | 4-5h |
 | 44. Como administrador quiero acceder a las noticias menos influyentes para poder borrarlas. | Must | 2 | 2-3h |
+
+## DOR (Definition of Ready)
+
+## DOD (Definition of Done)
+Un elemento o tarea del Product Backlog se considerará “Hecho” cuando cumpla con los siguientes criterios:
+### Criterios generales
+* La tarea cumple con el objetivo funcional para el que fue creada.
+* Se ha realizado la documentación completa y actualizada, incluyendo detalles técnicos, pasos seguidos y resultados obtenidos.
+* Se han efectuado todas las pruebas necesarias (funcionales, de rendimiento y usabilidad), garantizando la ausencia de errores y la eficiencia en el uso de recursos.
+* El código o producto entregable ha sido revisado y validado por los miembros del equipo o el responsable asignado.
+
+### Responsabilidad y trazabilidad
+* El miembro responsable de la tarea debe quedar claramente identificado.
+* Este deberá aportar una explicación detallada del enfoque utilizado, la solución implementada y los beneficios o impactos de dicha implementación.
+
+### Criterios de aceptación
+La tarea será considerada no completada si:
+* La solución no es aprobada por el equipo de desarrollo o por el cliente/product owner.
+* Los requisitos funcionales o de calidad no se cumplen plenamente.
+* Existen observaciones pendientes o desacuerdos respecto a la implementación.
