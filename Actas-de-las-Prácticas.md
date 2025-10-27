@@ -1,6 +1,5 @@
 ## Acta 1ª Práctica
-### **Fecha:**  
-24 de septiembre de 2025
+### **Fecha:**  24 de septiembre de 2025
 
 ### **Participantes:**
 *	Lucas Méndez Fernández
@@ -32,8 +31,7 @@ Propuesta inicial del proyecto y organización general del grupo y sus normas.
 
 
 ## Acta 2ª Práctica
-### **Fecha:** 
-1 de octubre de 2025
+### **Fecha:** 1 de octubre de 2025
 
 ### **Participantes:**
 *	Lucas Méndez Fernández
