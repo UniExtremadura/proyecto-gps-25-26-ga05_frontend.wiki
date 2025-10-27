@@ -23,11 +23,11 @@ Propuesta inicial del proyecto y organización general del grupo y sus normas.
 **Notas:**
 * Mantener un registro de toda aquella decisión con importancia
  
-**Elementos de acción:**
+### **Elementos de acción:**
 * Realización del Team Charter.
 * Identificación del modelo de desarrollo a seguir.
  
-**Decisiones finales:**
+### **Decisiones finales:**
 * Planear implementación del proyecto
 
 
@@ -45,7 +45,7 @@ Propuesta inicial del proyecto y organización general del grupo y sus normas.
 ### **Objetivos:** 
 Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo del equipo. Comienzo de la realización del project en ProjectLibre. 
 
-###**Temas de debate:**
+### **Temas de debate:**
 
 **Hora:** 9:30
 
@@ -54,8 +54,6 @@ Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo
 **Presentador:** David Blanco Miranda
 
 ----------------------------------------------------
-
-**Temas de debate:**
 
 **Hora:** 9:40
 
@@ -68,8 +66,6 @@ Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo
 * Precisar lo máximo posible para evitar cambios próximos.
 
 ----------------------------------------------------
-
-**Temas de debate:**
 
 **Hora:** 10:10
 
