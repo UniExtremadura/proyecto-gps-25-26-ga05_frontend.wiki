@@ -19,11 +19,11 @@ Participantes:
 **Presentador:** David Blanco Miranda
 
 **Notas:**
-•	Mantener un registro de toda aquella decisión con importancia
+* Mantener un registro de toda aquella decisión con importancia
  
 **Elementos de acción:**
-•	Realización del Team Charter.
-•	Identificación del modelo de desarrollo a seguir.
+* Realización del Team Charter.
+* Identificación del modelo de desarrollo a seguir.
  
 **Decisiones finales:**
 •	Planear implementación del proyecto
