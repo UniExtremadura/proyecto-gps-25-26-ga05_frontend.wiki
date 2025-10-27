@@ -62,20 +62,22 @@
 * Crear tabla de estimación de esfuerzo para cada rol.
 * Precisar lo máximo posible para evitar cambios próximos.
 
+----------------------------------------------------
+
 **Temas de debate:**
 
-**Hora:** 9:30
+**Hora:** 10:10
 
 **Elemento:** Reunión
 
 **Presentador:** David Blanco Miranda
 
 **Notas:**
-* Mantener un registro de toda aquella decisión con importancia
+* Generar todas las HU plausibles y cribar las innecesarias posteriormente. 
  
 **Elementos de acción:**
-* Realización del Team Charter.
-* Identificación del modelo de desarrollo a seguir.
+* Revisar posibles fallos en lo realizado hasta el momento. 
+* Corregir periódicamente el tiempo que emplearemos en próximas iteraciones del proyecto.
  
 **Decisiones finales:**
 * Planear implementación del proyecto
