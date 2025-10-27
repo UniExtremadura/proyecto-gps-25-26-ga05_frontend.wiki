@@ -9,10 +9,15 @@ Participantes:
 *	Adrián Benítez Merino
 
 **Objetivos:** Propuesta inicial del proyecto y organización general del grupo y sus normas.
+
 **Temas de debate:**
+
 **Hora:** 9:30
+
 **Elemento:** Reunión
+
 **Presentador:** David Blanco Miranda
+
 **Notas:**
 •	Mantener un registro de toda aquella decisión con importancia
  
