@@ -1,4 +1,3 @@
-###  Actas de las Prácticas 
 ## Acta 1ª Practica
 Fecha:  24 de septiembre de 2025
 Participantes:
@@ -26,4 +25,4 @@ Participantes:
 * Identificación del modelo de desarrollo a seguir.
  
 **Decisiones finales:**
-•	Planear implementación del proyecto
+* Planear implementación del proyecto
