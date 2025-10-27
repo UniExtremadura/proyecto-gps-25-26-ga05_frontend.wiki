@@ -1,4 +1,4 @@
-## Acta 1ª Practica
+## Acta 1ª Práctica
 Fecha:  24 de septiembre de 2025
 Participantes:
 *	Lucas Méndez Fernández
