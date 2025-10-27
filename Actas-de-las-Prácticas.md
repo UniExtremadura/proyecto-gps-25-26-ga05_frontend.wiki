@@ -96,7 +96,8 @@ Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo
 *	David Blanco Miranda
 *	Adrián Benítez Merino
 
-### **Objetivos:** Estimación y priorización de los requisitos mediante Planning Poker. Comienzo de la realización de la proyección del proyecto en ProjectLibre.
+### **Objetivos:** 
+Estimación y priorización de los requisitos mediante Planning Poker. Comienzo de la realización de la proyección del proyecto en ProjectLibre.
 
 ### **Temas de debate:**
 
@@ -140,6 +141,64 @@ Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo
 ### **Decisiones finales:**
 * Aumentar la carga de trabajo dirigida al project
 * Pulir lo mejor posible la práctica debido a la cercanía de la primera entrega
+
+
+## Acta 4ª Práctica
+### **Fecha:**  15 de octubre de 2025
+
+### **Participantes:**
+*	Pablo Fernández Rollán
+*	Antonio Gabriel Cabello González
+*	David Blanco Miranda
+*	Adrián Benítez Merino
+
+### **Objetivos:** 
+Revisión general de la primera entrega. Comienzo de la organización del proyecto en Jira.
+
+### **Temas de debate:**
+
+**Hora:** 9:30
+
+**Elemento:** Reunión
+
+**Presentador:** David Blanco Miranda
+
+**Notas:**
+* Solventar fallos de la primera entrega lo antes posible.
+
+---------------------------------------------
+
+**Hora:** 10:10
+
+**Elemento:** Project Libre
+
+**Presentador:** David Blanco Miranda
+
+**Notas:**
+* Ajustar adecuadamente tiempos de comienzo y final de las tareas.
+* Cambiar el project por 3 projects independientes. 
+
+---------------------------------------------
+
+**Hora:** 10:45
+
+**Elemento:** Jira 
+
+**Presentador:** David Blanco Miranda
+
+**Notas:**
+* Familiarizarse con Jira lo antes posible. 
+ 
+### **Elementos de acción:**
+* Corrección de los fallos de la primera entrega.
+* Realización de cambios en el project.
+* Comienzo de planificación del proyecto en Jira.
+
+ 
+### **Decisiones finales:**
+* Priorizar la finalización del project y la corrección de errores. 
+* Planificar de manera correcta el primer Sprint en Jira.
+* Comenzar a gestionar la segunda entrega.
 
 
 
