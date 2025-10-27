@@ -87,18 +87,18 @@ Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo
 
 
 ## Acta 3ª Práctica
-**Fecha:**  8 de octubre de 2025
+### **Fecha:**  8 de octubre de 2025
 
-**Participantes:**
+### **Participantes:**
 *	Lucas Méndez Fernández
 *	Pablo Fernández Rollán
 *	Antonio Gabriel Cabello González
 *	David Blanco Miranda
 *	Adrián Benítez Merino
 
-**Objetivos:** Estimación y priorización de los requisitos mediante Planning Poker. Comienzo de la realización de la proyección del proyecto en ProjectLibre.
+### **Objetivos:** Estimación y priorización de los requisitos mediante Planning Poker. Comienzo de la realización de la proyección del proyecto en ProjectLibre.
 
-**Temas de debate:**
+### **Temas de debate:**
 
 **Hora:** 9:30
 
@@ -111,8 +111,6 @@ Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo
 
 ---------------------------------------------
 
-**Temas de debate:**
-
 **Hora:** 9:40
 
 **Elemento:** Excel (Realización del Planning Poker)
@@ -124,8 +122,6 @@ Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo
 
 ---------------------------------------------
 
-**Temas de debate:**
-
 **Hora:** 10:30
 
 **Elemento:** Project Libre
@@ -136,12 +132,12 @@ Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo
 * Familiarizarse lo antes posible con el programa. 
 * Realizar una mejor gestión de los recursos en el project 
  
-**Elementos de acción:**
+### **Elementos de acción:**
 * Revisar posibles fallos en lo realizado hasta el momento.
 * Añadir dependencias y relaciones entre recursos.
 * Recalibrar la estimación del esfuerzo y recursos dirigidos a cada rol. 
  
-**Decisiones finales:**
+### **Decisiones finales:**
 * Aumentar la carga de trabajo dirigida al project
 * Pulir lo mejor posible la práctica debido a la cercanía de la primera entrega
 
