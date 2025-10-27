@@ -7,3 +7,7 @@ Para la planificación del primer sprint se ha tratado de recoger aquellas tarea
 - Pablo deberá de implementar una lógica de búsqueda que facilite la navegación y obtención del contenido deseado por el usuario. Además buscará una solución para almacenar las portadas de los álbumes que introduzcan los artistas para sus obras y modificará las vistas para que el artista pueda añadir otros artistas que lo acompañen en sus canciones.
 
 Se ha omitido el comienzo de tareas relacionadas con el servicio de Estadísticas puesto que no se consideran primordiales y obligatorias para continuar con el proceso de desarrollo del software. El equipo se ha enfocado en poder ofrecer operaciones básicas implicadas directamente con la lógica de negocio de la empresa cliente que con total seguridad deberán ser funcionales y consumir los recursos adecuados
+# Diagrama de flujo acumulado
+
+<img width="1541" height="625" alt="diagrama_de_flujo" src="https://github.com/user-attachments/assets/a7c89eab-fbf9-46e6-9986-26ae6ea3a449" />
+
