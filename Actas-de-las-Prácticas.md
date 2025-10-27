@@ -1,5 +1,6 @@
 ## Acta 1ª Práctica
-**Fecha:**  24 de septiembre de 2025
+### **Fecha:**  
+24 de septiembre de 2025
 
 ### **Participantes:**
 *	Lucas Méndez Fernández
@@ -31,18 +32,20 @@ Propuesta inicial del proyecto y organización general del grupo y sus normas.
 
 
 ## Acta 2ª Práctica
-**Fecha:**  1 de octubre de 2025
+### **Fecha:** 
+1 de octubre de 2025
 
-**Participantes:**
+### **Participantes:**
 *	Lucas Méndez Fernández
 *	Pablo Fernández Rollán
 *	Antonio Gabriel Cabello González
 *	David Blanco Miranda
 *	Adrián Benítez Merino
 
-**Objetivos:** Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo del equipo. Comienzo de la realización del project en ProjectLibre. 
+### **Objetivos:** 
+Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo del equipo. Comienzo de la realización del project en ProjectLibre. 
 
-**Temas de debate:**
+###**Temas de debate:**
 
 **Hora:** 9:30
 
@@ -77,12 +80,12 @@ Propuesta inicial del proyecto y organización general del grupo y sus normas.
 **Notas:**
 * Generar todas las HU plausibles y cribar las innecesarias posteriormente. 
  
-**Elementos de acción:**
+### **Elementos de acción:**
 * Revisar posibles fallos en lo realizado hasta el momento. 
 * Corregir periódicamente el tiempo que emplearemos en próximas iteraciones del proyecto.
 * Gestionar de forma adecuada las dependencias y relaciones entre HU
  
-**Decisiones finales:**
+### **Decisiones finales:**
 * Dar gran importancia a la gestión de HU y requisitos 
 * Corregir errores anteriores hallados en la practica
 
