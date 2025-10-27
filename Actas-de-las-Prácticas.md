@@ -8,7 +8,8 @@
 *	David Blanco Miranda
 *	Adrián Benítez Merino
 
-### **Objetivos:** Propuesta inicial del proyecto y organización general del grupo y sus normas.
+### **Objetivos:** 
+Propuesta inicial del proyecto y organización general del grupo y sus normas.
 
 ### **Temas de debate:**
 
