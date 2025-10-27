@@ -186,6 +186,25 @@ Por otra parte, el proceso de estimación se ha llevado a cabo utilizando _Plann
 | 44. Como administrador quiero acceder a las noticias menos influyentes para poder borrarlas. | Must | 2 | 2-3h |
 
 ## DOR (Definition of Ready)
+Un elemento o tarea del Product Backlog se considerará “Listo para comenzar” cuando cumpla con los siguientes criterios:
+
+### Criterios generales
+* La tarea está claramente definida, con objetivos y alcance bien especificados.
+* Los requisitos funcionales y no funcionales están detallados y entendidos por el equipo.
+* Se han identificado todas las dependencias necesarias para su ejecución (otros módulos, recursos o aprobaciones).
+* La tarea tiene estimación de esfuerzo (tiempo o puntos de historia) realizada por el equipo.
+* Los criterios de aceptación están definidos, claros y medibles.
+* Los recursos necesarios (herramientas, acceso a servidores, imágenes, bases de datos, APIs, etc.) están disponibles o planificados.
+
+### Responsabilidad y trazabilidad
+* El Product Owner o responsable del backlog ha revisado y validado la información de la tarea.
+* Todos los miembros del equipo que ejecutarán la tarea entienden lo que se espera y no existen dudas sobre cómo abordarla.
+
+### Criterios de aceptación
+La tarea no se considera lista para trabajar si:
+* Los objetivos o requisitos son confusos o incompletos.
+* Faltan recursos clave para su desarrollo.
+* Los criterios de aceptación no están claros o son ambiguos.
 
 ## DOD (Definition of Done)
 Un elemento o tarea del Product Backlog se considerará “Hecho” cuando cumpla con los siguientes criterios:
