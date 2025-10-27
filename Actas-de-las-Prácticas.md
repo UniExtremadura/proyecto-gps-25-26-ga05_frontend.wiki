@@ -1,7 +1,7 @@
 ## Acta 1ª Práctica
 **Fecha:**  24 de septiembre de 2025
 
-**Participantes:**
+#**Participantes:**
 *	Lucas Méndez Fernández
 *	Pablo Fernández Rollán
 *	Antonio Gabriel Cabello González
