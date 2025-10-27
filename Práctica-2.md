@@ -7,9 +7,9 @@ Participantes:
 *	Antonio Gabriel Cabello González
 *	David Blanco Miranda
 *	Adrián Benítez Merino
-Objetivos: Propuesta inicial del proyecto y organización general del grupo y sus normas.
-Temas de debate:
-Hora: 9:30
+`Objetivos:` Propuesta inicial del proyecto y organización general del grupo y sus normas.
+`Temas de debate:`
+`Hora:` 9:30
 Elemento: Reunión
 Presentador: David Blanco Miranda
 Notas:
