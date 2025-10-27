@@ -1,4 +1,4 @@
-# Informe Jira
+## Informe Jira
 Para la planificación del primer sprint se ha tratado de recoger aquellas tareas con mayor prioridad y que son imprescindibles para el desarrollo de la aplicación. En el plan de actividad del equipo se propone avanzar de manera conjunta tanto en la implementación del backend, para preparar la lógica interna del programa, como del frontend para construir las futuras vistas de las que dispondrá el usuario. Se ha decidido de manera conjunta que la distribución de tareas sea igualitaria entre los miembros del equipo de trabajo atendiendo a su disponibilidad, su rol dentro de la organización y tratando de no sobrecargar a los miembros. La asignación de tareas para cada uno de los integrantes se resume de la siguiente manera:
 - Gabriel reúne tareas relacionadas con la creación de endpoints sobre los servicios de Contenido y Usuario, asi como de añadir la lógica de procesamiento para los distintos tipos de compra (digital/física).
 - Lucas tiene un conjunto de actividades relacionadas con el frontend, entre ellas crear las interfaces para el registro de usuarios, para el espacio de compras, para la personalización del perfil de artista y el formulario de publicación de álbumes. Se ha decidido que Lucas tenga estas tareas que no están implicadas directamente en el desarrollo backend puesto que él no cursa la asignatura de arquitecturas de servicios en entornos empresariales.
@@ -7,7 +7,8 @@ Para la planificación del primer sprint se ha tratado de recoger aquellas tarea
 - Pablo deberá de implementar una lógica de búsqueda que facilite la navegación y obtención del contenido deseado por el usuario. Además buscará una solución para almacenar las portadas de los álbumes que introduzcan los artistas para sus obras y modificará las vistas para que el artista pueda añadir otros artistas que lo acompañen en sus canciones.
 
 Se ha omitido el comienzo de tareas relacionadas con el servicio de Estadísticas puesto que no se consideran primordiales y obligatorias para continuar con el proceso de desarrollo del software. El equipo se ha enfocado en poder ofrecer operaciones básicas implicadas directamente con la lógica de negocio de la empresa cliente que con total seguridad deberán ser funcionales y consumir los recursos adecuados
-# Diagrama de flujo acumulado
+## Diagrama de flujo acumulado
+El siguiente gráfico el estado inicial de todas las tareas recopiladas hasta el momento. Al tratarse del inicio del proyecto todas las tareas se encuentran en el estado "Por hacer", estando a la espera de ser valoradas para poner su desarrollo en curso (a pesar de que el diagrama muestre tareas ya terminadas se trata de un error que no se ha podido corregir)
+<img width="921" height="602" alt="diagrama_de_flujo_acumulativo" src="https://github.com/user-attachments/assets/cb9b2813-f24b-4431-b88d-9cb47d90c943" />
 
-<img width="1541" height="625" alt="diagrama_de_flujo" src="https://github.com/user-attachments/assets/a7c89eab-fbf9-46e6-9986-26ae6ea3a449" />
 
