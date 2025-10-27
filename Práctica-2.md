@@ -8,6 +8,6 @@ Para la planificación del primer sprint se ha tratado de recoger aquellas tarea
 
 Se ha omitido el comienzo de tareas relacionadas con el servicio de Estadísticas puesto que no se consideran primordiales y obligatorias para continuar con el proceso de desarrollo del software. El equipo se ha enfocado en poder ofrecer operaciones básicas implicadas directamente con la lógica de negocio de la empresa cliente que con total seguridad deberán ser funcionales y consumir los recursos adecuados
 ## Diagrama de flujo acumulado
-El siguiente gráfico el estado inicial de todas las tareas recopiladas hasta el momento. Al tratarse del inicio del proyecto todas las tareas se encuentran en el estado "Por hacer", estando a la espera de ser valoradas para poner su desarrollo en curso (a pesar de que el diagrama muestre tareas ya terminadas se trata de un error que no se ha podido corregir).
+El siguiente gráfico muestra el estado inicial de todas las tareas recopiladas hasta el momento. Al tratarse del inicio del proyecto todas las actividades se encuentran en el estado "Por hacer", estando a la espera de ser valoradas para poner su desarrollo en curso (a pesar de que el diagrama muestre tareas ya terminadas se trata de un error que no se ha podido corregir).
 
 <img width="925" height="625" alt="diagrama_de_flujo_acumulativo" src="https://github.com/user-attachments/assets/e7417122-bb59-4377-a033-b67d6f5b0fd9" />
