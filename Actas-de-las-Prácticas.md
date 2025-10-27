@@ -53,6 +53,8 @@ Acordar la definición general de requisitos del proyecto. Cálculo del esfuerzo
 
 **Presentador:** David Blanco Miranda
 
+**Notas:**
+
 ----------------------------------------------------
 
 **Hora:** 9:40
@@ -216,7 +218,7 @@ Limar asperezas en la primera entrega. Continuación de la gestión del proyecto
 
 **Hora:** 9:30
 
-**Elemento:** Reunión
+**Elemento:** Project Libre
 
 **Presentador:** David Blanco Miranda
 
@@ -225,9 +227,9 @@ Limar asperezas en la primera entrega. Continuación de la gestión del proyecto
 
 ---------------------------------------------
 
-**Hora:** 10:10
+**Hora:** 10:50
 
-**Elemento:** Project Libre
+**Elemento:** Jira
 
 **Presentador:** David Blanco Miranda
 
