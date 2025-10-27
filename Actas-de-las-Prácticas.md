@@ -201,6 +201,47 @@ Revisión general de la primera entrega. Comienzo de la organización del proyec
 * Comenzar a gestionar la segunda entrega.
 
 
+## Acta 5ª Práctica
+### **Fecha:**  22 de octubre de 2025
+
+### **Participantes:**
+*	Pablo Fernández Rollán
+*	Antonio Gabriel Cabello González
+*	David Blanco Miranda
+*	Adrián Benítez Merino
+
+### **Objetivos:** 
+Limar asperezas en la primera entrega. Continuación de la gestión del proyecto en Jira. 
+
+### **Temas de debate:**
+
+**Hora:** 9:30
+
+**Elemento:** Reunión
+
+**Presentador:** David Blanco Miranda
+
+**Notas:**
+* Solventar lo antes posible los fallos reflejados en la revisión de la primera entrega 
+
+---------------------------------------------
+
+**Hora:** 10:10
+
+**Elemento:** Project Libre
+
+**Presentador:** David Blanco Miranda
+
+**Notas:**
+* Añadir tareas y organizar los sprints.
+ 
+### **Elementos de acción:**
+* Revisar los fallos de la primera entrega.
+* Avanzar la gestión del proyecto en Jira
+
+### **Decisiones finales:**
+* Priorizar por encima de todo la solventación de errores de la primera entrega.
+
 
 
 
