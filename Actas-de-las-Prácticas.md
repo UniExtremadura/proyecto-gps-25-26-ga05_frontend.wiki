@@ -205,10 +205,9 @@ Revisión general de la primera entrega. Comienzo de la organización del proyec
 ### **Fecha:**  22 de octubre de 2025
 
 ### **Participantes:**
-*	Pablo Fernández Rollán
+*	Lucas Méndez Fernández
 *	Antonio Gabriel Cabello González
 *	David Blanco Miranda
-*	Adrián Benítez Merino
 
 ### **Objetivos:** 
 Limar asperezas en la primera entrega. Continuación de la gestión del proyecto en Jira. 
