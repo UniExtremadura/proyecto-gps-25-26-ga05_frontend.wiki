@@ -33,14 +33,14 @@
   * **Elemento:** Reunión
   * **Presentador:** David Blanco Miranda
   * **Notas:**
-    * ---
+  ---
   * **Hora:** 9:40
   * **Elemento:** Excel
   * **Presentador:** David Blanco Miranda
   * **Notas:**
     * Crear tabla de estimación de esfuerzo para cada rol.
     * Precisar lo máximo posible para evitar cambios próximos.
-    * ---
+  ---
   * **Hora:** 10:10
   * **Elemento:** Reunión
   * **Presentador:** David Blanco Miranda
@@ -69,13 +69,13 @@
   * **Presentador:** David Blanco Miranda
   * **Notas:**
     * Procurar repartir las tareas de forma más adecuada.
-    * ---
+  ---
   * **Hora:** 9:40
   * **Elemento:** Excel (Realización del Planning Poker)
   * **Presentador:** David Blanco Miranda
   * **Notas:**
     * Revisar antes de la primera entrega los requisitos del Planning Poker y su prioridad.
-    * ---
+  ---
   * **Hora:** 10:30
   * **Elemento:** Project Libre
   * **Presentador:** David Blanco Miranda
@@ -104,14 +104,14 @@
   * **Presentador:** David Blanco Miranda
   * **Notas:**
     * Solventar fallos de la primera entrega lo antes posible.
-    * ---
+  ---
   * **Hora:** 10:10
   * **Elemento:** Project Libre
   * **Presentador:** David Blanco Miranda
   * **Notas:**
     * Ajustar adecuadamente tiempos de comienzo y final de las tareas.
     * Cambiar el project por 3 projects independientes.
-    * ---
+  ---
   * **Hora:** 10:45
   * **Elemento:** Jira
   * **Presentador:** David Blanco Miranda
@@ -139,7 +139,7 @@
   * **Presentador:** David Blanco Miranda
   * **Notas:**
     * Solventar lo antes posible los fallos reflejados en la revisión de la primera entrega
-    * ---
+  ---
   * **Hora:** 10:50
   * **Elemento:** Jira
   * **Presentador:** David Blanco Miranda
