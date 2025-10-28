@@ -1,7 +1,9 @@
-## Informe Jira
+## Introducción
 Para la planificación del primer sprint se ha tratado de recoger aquellas tareas con mayor prioridad y que son imprescindibles para el desarrollo de la aplicación. A estos efectos, se ha intentado incluir tareas que, según la priorización por _MoSCoW_, están catalogadas como **"Must"** y **"Should"**. Además, se han tenido en cuenta las **dependencias** entre requisitos, y se ha esquematizado que la implementación debe comenzar por los componentes del núcleo de la aplicación, que no dependen de otros o cuyas dependencias están recogidas dentro del desarrollo del mismo Sprint 1.
 
 La planificación acordada por el equipo propone un **desarrollo paralelo de _backend_ y _frontend_**, de forma que se implementen, prueben y desplieguen funcionalidades de la lógica interna, a la vez que las vistas para el usuario. Se ha decidido de manera conjunta que la distribución de tareas sea igualitaria entre los miembros del equipo de trabajo, atendiendo a su disponibilidad, su rol dentro de la organización y evitando a toda costa no sobrecargar a los miembros.
+
+## Asignación de tareas
 
 La asignación de tareas para cada uno de los integrantes se puede resumir de la siguiente forma:
 - **Gabriel** reúne tareas relacionadas con la creación de endpoints sobre los microservicios de _Contenido_ y _Usuario_, asi como de añadir la lógica de procesamiento para los distintos tipos de compra (digital/física).
