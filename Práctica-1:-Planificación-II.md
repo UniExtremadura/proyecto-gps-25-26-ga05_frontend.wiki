@@ -1,5 +1,9 @@
 > Proceso de desarrollo y esfuerzo del equipo
 
+> [Acta 1](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-1%C2%AA-sesi%C3%B3n)
+> [Acta 2](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-2%C2%AA-sesi%C3%B3n)
+> [Acta 3](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-3%C2%AA-sesi%C3%B3n)
+
 ## Identificación del modelo de proceso de desarrollo a seguir
 
 Para desarrollar nuestro trabajo emplearemos la metodología Scrum, adaptada a nuestro contexto y a los acuerdos iniciales del equipo.
