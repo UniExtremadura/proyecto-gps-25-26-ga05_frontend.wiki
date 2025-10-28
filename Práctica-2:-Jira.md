@@ -3,10 +3,13 @@ Para la planificación del primer sprint se ha tratado de recoger aquellas tarea
 
 La planificación acordada por el equipo propone un **desarrollo paralelo de _backend_ y _frontend_**, de forma que se implementen, prueben y desplieguen funcionalidades de la lógica interna, a la vez que las vistas para el usuario. Se ha decidido de manera conjunta que la distribución de tareas sea igualitaria entre los miembros del equipo de trabajo, atendiendo a su disponibilidad, su rol dentro de la organización y evitando a toda costa no sobrecargar a los miembros.
 
-## Trabajo en Jira
-Antes de pasar a introducir las historias de usuario y tareas en Jira, ha sido necesario trabajar bastante sobre la primera práctica de la asignatura: como la especificación de _ProjectLibre_ no estaba correctamente ajustada, el trabajo sobre Jira se vio atrasado. Sin embargo, una vez las historias y tareas quedaron listas en los tres _ProjectLibre_, se procedió a su configuración en Jira teniendo en cuenta diversos aspectos:
+## Trabajo en _Jira_
+Antes de pasar a introducir las historias de usuario y tareas en _Jira_, ha sido necesario trabajar bastante sobre la primera práctica de la asignatura: como la especificación de _ProjectLibre_ no estaba correctamente ajustada, el trabajo sobre _Jira_ se vio atrasado. Sin embargo, una vez las historias y tareas quedaron listas en los tres _ProjectLibre_, se procedió a su configuración en _Jira_ teniendo en cuenta diversos aspectos:
+* Se especificaron en primer lugar las épicas, encargadas de agrupar las historias de usuario, y los sprints SCRUM.
 * Todas las historias de usuario se añadieron al _backlog_.
 * Las historias correspondientes al primer sprint se introdujeron con fechas concretas, y se especificaron los criterios de aceptación de cada una mediante las subtareas a realizar por cada integrante del equipo.
+* Se asignaron etiquetas a todos los elementos del backlog.
+* Se trasladaron las dependencias entre historias definidas en el _ProjectLibre_ a _Jira_ mediante dependencias que imponen bloqueos.
 
 ## Asignación de tareas
 
