@@ -1,3 +1,5 @@
+> Enlace al proyecto de Jira: [https://ga05-gps25.atlassian.net/jira/software/projects/GA05/summary?atlOrigin=eyJpIjoiNjIwNmZiNjhjYjBhNDNiZTk5N2I0NmIwMWE3NTVhMmYiLCJwIjoiaiJ9](https://ga05-gps25.atlassian.net/jira/software/projects/GA05/summary?atlOrigin=eyJpIjoiNjIwNmZiNjhjYjBhNDNiZTk5N2I0NmIwMWE3NTVhMmYiLCJwIjoiaiJ9)
+
 > [Acta 4](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-4%C2%AA-sesi%C3%B3n)
 > [Acta 5](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-5%C2%AA-sesi%C3%B3n)
 
