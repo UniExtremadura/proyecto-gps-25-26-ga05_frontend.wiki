@@ -1,3 +1,6 @@
+> [Acta 4](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-4%C2%AA-sesi%C3%B3n)
+> [Acta 5](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-5%C2%AA-sesi%C3%B3n)
+
 ## Introducción
 Para la planificación del primer sprint se ha tratado de recoger aquellas tareas con mayor prioridad y que son imprescindibles para el desarrollo de la aplicación. A estos efectos, se ha intentado incluir tareas que, según la priorización por _MoSCoW_, están catalogadas como **"Must"** y **"Should"**. Además, se han tenido en cuenta las **dependencias** entre requisitos, y se ha esquematizado que la implementación debe comenzar por los componentes del núcleo de la aplicación, que no dependen de otros o cuyas dependencias están recogidas dentro del desarrollo del mismo Sprint 1.
 
