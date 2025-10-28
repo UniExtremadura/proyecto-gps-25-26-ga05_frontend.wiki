@@ -1,12 +1,12 @@
 ## Acta 1ª Práctica
 * **Fecha:**  24 de septiembre de 2025
 
-### **Participantes:**
-*	Lucas Méndez Fernández
-*	Pablo Fernández Rollán
-*	Antonio Gabriel Cabello González
-*	David Blanco Miranda
-*	Adrián Benítez Merino
+* **Participantes:**
+ * Lucas Méndez Fernández
+ * Pablo Fernández Rollán
+ * Antonio Gabriel Cabello González
+ * David Blanco Miranda
+ * Adrián Benítez Merino
 
 ### **Objetivos:** 
 Propuesta inicial del proyecto y organización general del grupo y sus normas.
