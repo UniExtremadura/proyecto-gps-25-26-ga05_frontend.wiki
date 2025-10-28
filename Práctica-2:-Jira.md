@@ -23,14 +23,40 @@ La asignación de tareas para cada uno de los integrantes se puede resumir de la
 Se ha omitido el comienzo de tareas relacionadas con el microservicio de _Estadísticas_ puesto que no se consideran primordiales, y aunque son necesarias, su desarrollo se beneficiará de tener primero una buena base de trabajo ya hecha. El equipo se ha enfocado en garantizar el correcto funcionamiento de las operaciones centrales del negocio, asegurando que consuman los recursos de manera eficiente.
 
 ## Diagrama de flujo acumulado
-El siguiente gráfico muestra el estado inicial de todas las tareas recopiladas hasta el momento. Al tratarse del inicio del proyecto, todas las actividades se encuentran en el estado **"Por hacer"**, estando a la espera de ser valoradas para poner su desarrollo en curso (a pesar de que el diagrama muestre que en algún momento hubo tareas terminadas, se trata de un error derivado de la incorrecta asignación inicial de fechas).
+El siguiente gráfico muestra el estado inicial de todas las tareas recopiladas hasta el momento. Al tratarse del inicio del proyecto, todas las actividades se encuentran en el estado **"Por hacer"**, estando a la espera de ser valoradas para poner su desarrollo en curso.
 
-<img width="925" height="625" alt="diagrama_de_flujo_acumulativo" src="https://github.com/user-attachments/assets/e7417122-bb59-4377-a033-b67d6f5b0fd9" />
+_Nota: A pesar de que el diagrama muestre que en algún momento hubo tareas terminadas, se trata de un error derivado de la incorrecta asignación inicial de fechas._
+
+<img width="960" height="625" alt="image" src="https://github.com/user-attachments/assets/ad1daaa0-b09c-4c9d-bbae-e74911f1d3f5" />
 
 ## Otros informes
 
 * **Gráfica de trabajo hecho:** Sirve para medir el estado del sprint con respecto de la tasa de evolución ideal, que no es más que una función lineal ascendente. Como no se ha completado nada de trabajo todavía, este esquema no tiene mayor utilidad.
+<img width="912" height="550" alt="image" src="https://github.com/user-attachments/assets/46554410-e075-4db9-9930-1ff973d2208a" />
+
 * **Diagrama de trabajo pendiente de sprint:** Se trata del gráfico inverso al anterior. Muestra el trabajo total restante para el sprint actual con respecto de la tasa de evolución ideal, que en este caso es una función lineal descendente. Al igual que el anterior, como no se ha completado trabajo, en este punto es inútil.
+<img width="912" height="550" alt="image" src="https://github.com/user-attachments/assets/501be7ef-005d-4b22-aa92-6a0922e137ea" />
+
+
 * **Información de velocidad:** Este esquema sirve para predecir la cantidad de trabajo que el equipo es capaz de asumir en futuros sprints, pero como no se ha completado ninguno, ahora mismo es inaccesible.
-* **Informe de duración de ciclo:** 
-* **Informe de frecuencia de implementación:** 
+* **Informe de duración de ciclo:** Calcula el tiempo medio que el equipo tarda en completar una tarea, usando los datos de las últimas 12 semanas. Por ahora estos datos no existen, y además Jira no se encuentra todavía conectado con _GitHub_.
+* **Informe de frecuencia de implementación:** Muestra con qué regularidad y volumen su equipo despliega código, permitiendo identificar la calidad de los despliegues. Al igual que el anterior informe, ni siquiera carga porque los datos no existen y no Jira no está vinculado a los repositorios.
+
+## Configuración del entorno
+
+Se han creado los siguientes cuatro repositorios de _GitHub_:
+- `proyecto-gps-25-26-ga05_frontend`
+- `proyecto-gps-25-26-ga05_contenido`
+- `proyecto-gps-25-26-ga05_usuarios`
+- `proyecto-gps-25-26-ga05_estadisticas`
+
+Cada uno de ellos tiene configuradas las siguiente ramas:
+- `main`: Código estable y listo para producción. Se ha configurado como **rama protegida**.
+- `develop`: Código en desarrollo para subir al `main` en la próxima _release_. Se ha configurado como **rama protegida**.
+- `hotfix`: Correcciones de errores.
+
+Además, conforme se vayan implementando las historias de usuario, se irán creando ramas `feature` para cada una de ellas.
+
+## Conclusiones
+
+Esta práctica ha servido al equipo como una extensión utilitaria de la primera, ya que ha servido para aplicar y extender la planificación a las herramientas reales con las que estarán trabajando durante la gestión de su proyecto software. Los desarrolladores cuentan ahora con todo a su disposición para comenzar con el código, y sólo con el tiempo será posible determinar si todo este trabajo de planificación se acerca a la realidad, o si por el contrario habrá que apoyarse en las tareas de gestión SCRUM, dedicadas a corregir desvíos y cuestiones problemáticas.
