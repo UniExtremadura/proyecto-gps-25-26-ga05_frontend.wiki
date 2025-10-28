@@ -12,12 +12,12 @@
   * **Elemento:** Reunión
   * **Presentador:** David Blanco Miranda
   * **Notas:**
-    * Mantener un registro de toda aquella decisión con importancia
+    * Mantener un registro de toda aquella decisión con importancia.
 * **Elementos de acción:**
   * Realización del Team Charter.
   * Identificación del modelo de desarrollo a seguir.
 * **Decisiones finales:**
-  * Planear implementación del proyecto
+  * Planear implementación del proyecto.
 
 ## Acta 2ª Sesión
 * **Fecha:** 1 de octubre de 2025
@@ -49,10 +49,10 @@
 * **Elementos de acción:**
   * Revisar posibles fallos en lo realizado hasta el momento.
   * Corregir periódicamente el tiempo que emplearemos en próximas iteraciones del proyecto.
-  * Gestionar de forma adecuada las dependencias y relaciones entre HU
+  * Gestionar de forma adecuada las dependencias y relaciones entre HU.
 * **Decisiones finales:**
-  * Dar gran importancia a la gestión de HU y requisitos
-  * Corregir errores anteriores hallados en la practica
+  * Dar gran importancia a la gestión de HU y requisitos.
+  * Corregir errores anteriores hallados en la practica.
 
 ## Acta 3ª Sesión
 * **Fecha:** 8 de octubre de 2025
@@ -81,14 +81,14 @@
   * **Presentador:** David Blanco Miranda
   * **Notas:**
     * Familiarizarse lo antes posible con el programa.
-    * Realizar una mejor gestión de los recursos en el project
+    * Realizar una mejor gestión de los recursos en el project.
 * **Elementos de acción:**
   * Revisar posibles fallos en lo realizado hasta el momento.
   * Añadir dependencias y relaciones entre recursos.
   * Recalibrar la estimación del esfuerzo y recursos dirigidos a cada rol.
 * **Decisiones finales:**
-  * Aumentar la carga de trabajo dirigida al project
-  * Pulir lo mejor posible la práctica debido a la cercanía de la primera entrega
+  * Aumentar la carga de trabajo dirigida al project.
+  * Pulir lo mejor posible la práctica debido a la cercanía de la primera entrega.
 
 ## Acta 4ª Sesión
 * **Fecha:** 15 de octubre de 2025
@@ -138,7 +138,7 @@
   * **Elemento:** Project Libre
   * **Presentador:** David Blanco Miranda
   * **Notas:**
-    * Solventar lo antes posible los fallos reflejados en la revisión de la primera entrega
+    * Solventar lo antes posible los fallos reflejados en la revisión de la primera entrega.
   ---
   * **Hora:** 10:50
   * **Elemento:** Jira
@@ -147,7 +147,7 @@
     * Añadir tareas y organizar los sprints.
 * **Elementos de acción:**
   * Revisar los fallos de la primera entrega.
-  * Avanzar la gestión del proyecto en Jira
+  * Avanzar la gestión del proyecto en Jira.
 * **Decisiones finales:**
   * Priorizar por encima de todo la solventación de errores de la primera entrega.
 
