@@ -1,4 +1,4 @@
-## Acta 1ª Práctica
+## Acta 1ª Sesión
 * **Fecha:** 24 de septiembre de 2025
 * **Participantes:**
   * Lucas Méndez Fernández
@@ -19,7 +19,7 @@
 * **Decisiones finales:**
   * Planear implementación del proyecto
 
-## Acta 2ª Práctica
+## Acta 2ª Sesión
 * **Fecha:** 1 de octubre de 2025
 * **Participantes:**
   * Lucas Méndez Fernández
@@ -54,7 +54,7 @@
   * Dar gran importancia a la gestión de HU y requisitos
   * Corregir errores anteriores hallados en la practica
 
-## Acta 3ª Práctica
+## Acta 3ª Sesión
 * **Fecha:** 8 de octubre de 2025
 * **Participantes:**
   * Lucas Méndez Fernández
@@ -90,7 +90,7 @@
   * Aumentar la carga de trabajo dirigida al project
   * Pulir lo mejor posible la práctica debido a la cercanía de la primera entrega
 
-## Acta 4ª Práctica
+## Acta 4ª Sesión
 * **Fecha:** 15 de octubre de 2025
 * **Participantes:**
   * Pablo Fernández Rollán
@@ -126,7 +126,7 @@
   * Planificar de manera correcta el primer Sprint en Jira.
   * Comenzar a gestionar la segunda entrega.
 
-## Acta 5ª Práctica
+## Acta 5ª Sesión
 * **Fecha:** 22 de octubre de 2025
 * **Participantes:**
   * Lucas Méndez Fernández
