@@ -3,6 +3,11 @@ Para la planificación del primer sprint se ha tratado de recoger aquellas tarea
 
 La planificación acordada por el equipo propone un **desarrollo paralelo de _backend_ y _frontend_**, de forma que se implementen, prueben y desplieguen funcionalidades de la lógica interna, a la vez que las vistas para el usuario. Se ha decidido de manera conjunta que la distribución de tareas sea igualitaria entre los miembros del equipo de trabajo, atendiendo a su disponibilidad, su rol dentro de la organización y evitando a toda costa no sobrecargar a los miembros.
 
+## Trabajo en Jira
+Antes de pasar a introducir las historias de usuario y tareas en Jira, ha sido necesario trabajar bastante sobre la primera práctica de la asignatura: como la especificación de _ProjectLibre_ no estaba correctamente ajustada, el trabajo sobre Jira se vio atrasado. Sin embargo, una vez las historias y tareas quedaron listas en los tres _ProjectLibre_, se procedió a su configuración en Jira teniendo en cuenta diversos aspectos:
+* Todas las historias de usuario se añadieron al _backlog_.
+* Las historias correspondientes al primer sprint se introdujeron con fechas concretas, y se especificaron los criterios de aceptación de cada una mediante las subtareas a realizar por cada integrante del equipo.
+
 ## Asignación de tareas
 
 La asignación de tareas para cada uno de los integrantes se puede resumir de la siguiente forma:
@@ -18,3 +23,11 @@ Se ha omitido el comienzo de tareas relacionadas con el microservicio de _Estad�
 El siguiente gráfico muestra el estado inicial de todas las tareas recopiladas hasta el momento. Al tratarse del inicio del proyecto, todas las actividades se encuentran en el estado **"Por hacer"**, estando a la espera de ser valoradas para poner su desarrollo en curso (a pesar de que el diagrama muestre que en algún momento hubo tareas terminadas, se trata de un error derivado de la incorrecta asignación inicial de fechas).
 
 <img width="925" height="625" alt="diagrama_de_flujo_acumulativo" src="https://github.com/user-attachments/assets/e7417122-bb59-4377-a033-b67d6f5b0fd9" />
+
+## Otros informes
+
+* **Gráfica de trabajo hecho:** Sirve para medir el estado del sprint con respecto de la tasa de evolución ideal, que no es más que una función lineal ascendente. Como no se ha completado nada de trabajo todavía, este esquema no tiene mayor utilidad.
+* **Diagrama de trabajo pendiente de sprint:** Se trata del gráfico inverso al anterior. Muestra el trabajo total restante para el sprint actual con respecto de la tasa de evolución ideal, que en este caso es una función lineal descendente. Al igual que el anterior, como no se ha completado trabajo, en este punto es inútil.
+* **Información de velocidad:** Este esquema sirve para predecir la cantidad de trabajo que el equipo es capaz de asumir en futuros sprints, pero como no se ha completado ninguno, ahora mismo es inaccesible.
+* **Informe de duración de ciclo:** 
+* **Informe de frecuencia de implementación:** 
