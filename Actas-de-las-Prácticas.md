@@ -151,5 +151,26 @@
 * **Decisiones finales:**
   * Priorizar por encima de todo la solventación de errores de la primera entrega.
 
+## Acta 6ª Sesión
+* **Fecha:** 29 de octubre de 2025
+* **Participantes:**
+  * Lucas Méndez Fernández
+  * Pablo Fernández Rollán
+  * Antonio Gabriel Cabello González
+  * David Blanco Miranda
+  * Adrián Benítez Merino
+* **Objetivos:** Comprender el flujo de trabajo de Github con Jira.
+* **Temas de debate:**
+  * **Hora:** 10:30
+  * **Elemento:** Github for Jira
+  * **Presentador:** David Blanco Miranda
+* **Elementos de acción:**
+  * Comprobar el correcto flujo de trabajo en los commits.
+  * Comenzar con el trabajo de implementación de código.
+* **Decisiones finales:**
+  * Es fundamental seguir el plan de trabajo establecido durante las anteriores entregas para avanzar con el proyecto a un buen ritmo.
+
+
+
 
 
