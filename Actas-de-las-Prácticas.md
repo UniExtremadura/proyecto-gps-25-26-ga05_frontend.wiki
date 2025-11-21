@@ -207,6 +207,25 @@
 * **Decisiones finales:**
   * Se debe crear todas las subtareas del tercer sprint y continuar desarrollando código ya que se va un poco retrasado con las historias por falta de tiempo y saturación con otras asignatura.
 
+## Acta 9ª Sesión
+* **Fecha:** 19 de noviembre de 2025
+* **Participantes:**
+  * Pablo Fernández Rollán
+  * Antonio Gabriel Cabello González
+  * David Blanco Miranda
+  * Adrián Benítez Merino
+* **Objetivos:** Continuar la aplicación.
+* **Temas de debate:**
+  * **Hora:** 10:30
+  * **Elemento:** Compensación de trabajo
+  * **Presentador:** David Blanco Miranda
+* **Elementos de acción:**
+  * Continuar con el buen uso de los commits.
+  * Continuar con el trabajo de implementación de código, y aumentar el ritmo ya que se acumula el trabajo.
+  * Compensar el trabajo por la expulsión de un integrante.
+* **Decisiones finales:**
+  * Continuar desarrollando código ya que se va un poco retrasado con las historias por falta de tiempo y saturación con otras asignatura. Además, se va a compensar las historias de usuario ya que se tiene un integrante menos en el equipo de trabajo.
+
 
 
 
