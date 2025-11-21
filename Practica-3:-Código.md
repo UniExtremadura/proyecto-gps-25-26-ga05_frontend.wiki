@@ -1,1 +1,0 @@
-* **Decisiones tomadas durante el desarrollo**
