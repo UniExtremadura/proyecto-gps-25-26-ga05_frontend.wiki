@@ -177,7 +177,7 @@
   * Antonio Gabriel Cabello González
   * David Blanco Miranda
   * Adrián Benítez Merino
-* **Objetivos:** Continuar la aplicación y explicar subtareas de las historias de usuario.
+* **Objetivos:** Continuar la aplicación y explicar subtareas de las historias de usuario del segundo sprint.
 * **Temas de debate:**
   * **Hora:** 10:30
   * **Elemento:** Decisión de tareas
@@ -188,6 +188,24 @@
   * Explicar las subtareas que se van a realizar en el segundo sprint.
 * **Decisiones finales:**
   * Se debe crear todas las subtareas del segundo sprint y continuar desarrollando código.
+
+## Acta 8ª Sesión
+* **Fecha:** 12 de noviembre de 2025
+* **Participantes:**
+  * Antonio Gabriel Cabello González
+  * David Blanco Miranda
+  * Adrián Benítez Merino
+* **Objetivos:** Continuar la aplicación y explicar subtareas de las historias de usuario del tercer sprint.
+* **Temas de debate:**
+  * **Hora:** 10:30
+  * **Elemento:** Decisión de tareas
+  * **Presentador:** David Blanco Miranda
+* **Elementos de acción:**
+  * Continuar con el buen uso de los commits.
+  * Continuar con el trabajo de implementación de código, y aumentar el ritmo ya que se acumula el trabajo.
+  * Explicar las subtareas que se van a realizar en el tercer sprint.
+* **Decisiones finales:**
+  * Se debe crear todas las subtareas del tercer sprint y continuar desarrollando código ya que se va un poco retrasado con las historias por falta de tiempo y saturación con otras asignatura.
 
 
 
