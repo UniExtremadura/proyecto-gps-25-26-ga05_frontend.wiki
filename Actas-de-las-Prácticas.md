@@ -170,6 +170,25 @@
 * **Decisiones finales:**
   * Es fundamental seguir el plan de trabajo establecido durante las anteriores entregas para avanzar con el proyecto a un buen ritmo.
 
+## Acta 7ª Sesión
+* **Fecha:** 5 de noviembre de 2025
+* **Participantes:**
+  * Pablo Fernández Rollán
+  * Antonio Gabriel Cabello González
+  * David Blanco Miranda
+  * Adrián Benítez Merino
+* **Objetivos:** Continuar la aplicación y explicar subtareas de las historias de usuario.
+* **Temas de debate:**
+  * **Hora:** 10:30
+  * **Elemento:** Decisión de tareas
+  * **Presentador:** David Blanco Miranda
+* **Elementos de acción:**
+  * Continuar con el buen uso de los commits.
+  * Continuar con el trabajo de implementación de código.
+  * Explicar las subtareas que se van a realizar en el segundo sprint.
+* **Decisiones finales:**
+  * Se debe crear todas las subtareas del segundo sprint y continuar desarrollando código.
+
 
 
 
