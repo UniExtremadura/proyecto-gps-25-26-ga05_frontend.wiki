@@ -1,3 +1,8 @@
+> [Acta 6](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-6%C2%AA-sesi%C3%B3n)
+> [Acta 7](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-7%C2%AA-sesi%C3%B3n)
+> [Acta 8](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-8%C2%AA-sesi%C3%B3n)
+> [Acta 9](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-9%C2%AA-sesi%C3%B3n)
+
 ## Proceso de trabajo seguido
 Para el desarrollo de esta práctica, se ha trabajado sobre cuatro repositorios alojados en el grupo GitHub de la asignatura, correspondientes a los tres microservicios esquematizados, añadiendo el frontend:
 * [UniExtremadura/proyecto-gps-25-26-ga05_frontend](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend)
