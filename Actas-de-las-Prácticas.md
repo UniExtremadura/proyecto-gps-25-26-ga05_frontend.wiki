@@ -202,10 +202,10 @@
   * **Presentador:** David Blanco Miranda
 * **Elementos de acción:**
   * Continuar con el buen uso de los commits.
-  * Continuar con el trabajo de implementación de código, y aumentar el ritmo ya que se acumula el trabajo.
+  * Continuar con el trabajo de implementación de código y aumentar el ritmo, ya que se acumula el trabajo.
   * Explicar las subtareas que se van a realizar en el tercer sprint.
 * **Decisiones finales:**
-  * Se debe crear todas las subtareas del tercer sprint y continuar desarrollando código ya que se va un poco retrasado con las historias por falta de tiempo y saturación con otras asignatura.
+  * Se deben crear todas las subtareas del tercer sprint y continuar desarrollando código. Se observa bastante retraso con la implementación de las historias, por falta de tiempo y saturación con otras asignaturas.
 
 ## Acta 9ª Sesión
 * **Fecha:** 19 de noviembre de 2025
@@ -224,7 +224,7 @@
   * Continuar con el trabajo de implementación de código, y aumentar el ritmo ya que se acumula el trabajo.
   * Compensar el trabajo por la expulsión de un integrante.
 * **Decisiones finales:**
-  * Continuar desarrollando código ya que se va un poco retrasado con las historias por falta de tiempo y saturación con otras asignatura. Además, se va a compensar las historias de usuario ya que se tiene un integrante menos en el equipo de trabajo.
+  * Continuar desarrollando código: se necesita una gran subida de ritmo. Por otra parte, se debe recalcular el número de historias de usuario a implementar, ya que se tiene un integrante menos en el equipo de trabajo.
 
 
 
