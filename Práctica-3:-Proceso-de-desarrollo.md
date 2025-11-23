@@ -17,6 +17,14 @@ Después de completar el trabajo de una historia de usuario en su rama, se proce
 
 En las siguientes imágenes se puede observar el buen funcionamiento de los commit en el flujo de trabajo (se realizan pocos commit, y se utiliza el merge no fast-forward):
 
+<p>Commits del microservicio de contenido</p>
+<img width="376" height="466" alt="image4" src="https://github.com/user-attachments/assets/41ba5c27-10b8-4cb1-a439-c0c72f646348" />
+
+<p>Commits del frontend</p>
+<img width="358" height="436" alt="image7" src="https://github.com/user-attachments/assets/f6d4ad8e-c34d-41c0-b832-666c1ae5ae2a" />
+
+Finalmente se ha realizado un merge a la rama **main** para denotar la versión estable relativa a la entrega de GPS (se realizará otro merge después de la entrega de ASEE)
+
 ## Decisiones tomadas durante el desarrollo
 Durante el desarrollo de la aplicación, se identificó que algunas historias de usuario presentaban funcionalidades duplicadas, o cuyo contenido ya estaba recogido por otra. En estos casos, se optó por marcarlas como finalizadas, puesto que sus requisitos ya se habían implementado dentro de otras historias. Los casos específicos fueron los siguientes:
    * **“Comunidad artistas (vista artista)” y “Comunidad artistas (vista usuario)”**: Tras pensar mejor en las funcionalidades que el grupo de trabajo quería incluir en las comunidades de artistas, se consideró que la única diferencia entre las vistas de artista y usuario consistía en que el artista tiene la capacidad de eliminar publicaciones en su comunidad, mientras que el usuario normal no. Dicho comportamiento ya estaba implementado en la historia de “Comunidad artista (vista artista”, por lo la otra vista se dio por completada.
@@ -45,9 +53,22 @@ La mejor forma de medir la eficiencia y llevar un control del trabajo realizado 
 
 Se presentan a continuación las que hemos considerado las más importantes dentro de las ofrecidas por Jira:
    * **Resumen de estado:** presenta el total de las actividades y el estado asignado a cada una, permitiendo ver el avance del proyecto con un vistazo. Como se mencionó anteriormente, las actividades pueden estar: completadas (done); por hacer (to do); en curso (in progress); eliminadas (eliminada). 
+<img width="553" height="306" alt="image2" src="https://github.com/user-attachments/assets/3ec1425d-ea69-4ecf-9229-b66c6b1f80fa" />
+
    * **Progreso en las épicas:** es ideal para nuestra situación, donde desde el principio hemos orientado a épicas el desarrollo. Muestra el avance clasificando las tareas por épica, simple y directa.
+<img width="719" height="408" alt="image5" src="https://github.com/user-attachments/assets/ddbbc3bd-3c72-44e6-b9ea-13b59bc73e00" />
+
    * **Informe de trabajo completado:** una vez más tenemos un título descriptivo, es una métrica útil para visualizar cómo ha avanzado gradualmente el desarrollo, aunque por motivos que desconocemos no muestra de manera fiel la evolución real. De manera alternativa se podría representar el opuesto (Trabajo restante). Ambas variantes presentan una directriz que muestra una estimación de la evolución del trabajo realizado para alcanzar los objetivos del sprint.
-     * Primer sprint:
-     * Segundo sprint:
-     * Tercer sprint:
+* Primer sprint:
+<img width="1683" height="579" alt="image6" src="https://github.com/user-attachments/assets/cc1c3109-eec5-4219-b608-67f2f0b5f81a" />
+
+* Segundo sprint:
+<img width="1696" height="687" alt="image1" src="https://github.com/user-attachments/assets/8c540456-5752-4b2f-b58c-f2f2f3e8df18" />
+
+* Tercer sprint:
+<img width="1690" height="676" alt="image8" src="https://github.com/user-attachments/assets/9af6136a-74f5-463c-aa53-c24226c4134b" />
+
+
    * **Diagrama de flujo acumulado:** muestra los cambios en el estado de las actividades respecto al tiempo. Un aumento rápido en "Listo" y una banda estrecha de "En curso" demuestra un flujo de trabajo eficiente (pocas tareas abiertas al mismo tiempo).
+<img width="1722" height="493" alt="image3" src="https://github.com/user-attachments/assets/2e225f78-ea0e-40be-9e33-74e92ae27c4d" />
+
