@@ -43,13 +43,27 @@ Como resultado, se han reducido los problemas de 46 a 37 (aunque, en la práctic
 
 <img width="667" height="619" alt="imagen" src="https://github.com/user-attachments/assets/4acfdd97-8654-4730-9986-bcbfe12d08a8" />
 
+<img width="1146" height="816" alt="imagen" src="https://github.com/user-attachments/assets/5b85898b-6aae-41c4-bbb6-02385b11c182" />
+
+
 ## Issues
 
 * *Fixed (Arreglados)*
-  * a
-  * 
-* a
-  * 
-* a
-  * 
-* *False Positives (Falsos Positivos).
+  * https://sonarcloud.io/project/issues?open=AZre6Mdb5xqckuCspmPE&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mip5xqckuCspmPx&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mip5xqckuCspmPy&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mip5xqckuCspmPz&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZrjrg5Pbjsq9HJQWHHw&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mia5xqckuCspmPa&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mia5xqckuCspmPj&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZrhN0M17Jovpk89aJRe&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZrhN0M17Jovpk89aJRf&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mia5xqckuCspmPi&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mia5xqckuCspmPh&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+* *False Positives (Falsos Positivos)*
+  * https://sonarcloud.io/project/issues?open=AZre6Mfn5xqckuCspmPF&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mfn5xqckuCspmPG&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mfn5xqckuCspmPH&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mfn5xqckuCspmPI&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mfn5xqckuCspmPJ&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
+  * https://sonarcloud.io/project/issues?open=AZre6Mfn5xqckuCspmPK&id=abenitezm_proyecto-gps-25-26-ga05_contenido_sonarcloud
