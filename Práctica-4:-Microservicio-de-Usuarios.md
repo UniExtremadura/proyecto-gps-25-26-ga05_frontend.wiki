@@ -50,6 +50,7 @@ En la siguiente imagen se puede ver un resumen general:
 <img width="1050" height="701" alt="image" src="https://github.com/user-attachments/assets/814ff9fa-9471-40ad-b03e-5c9b93af12a3" />
 
 Por último, en la siguiente imagen se puede ver cuantas incidencias se han completado, las que quedan abiertas y las que son falsos positivos:
+
 <img width="356" height="187" alt="image" src="https://github.com/user-attachments/assets/e4f6f8b6-67cb-4e08-a3ce-51d70548197b" />
 
 ## Incidencias resueltas
