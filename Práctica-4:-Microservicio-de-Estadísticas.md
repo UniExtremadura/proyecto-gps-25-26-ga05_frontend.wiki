@@ -8,7 +8,7 @@
 
 ***
 
-Este repositorio contiene una copia de todo el código y los recursos empleados para el microservicio de estadísticas usado para el proyecto. El objetivo de su creación es la realización de un análisis posterior a la fase de desarrollo para vislumbrar la calidad del código del servicio, eliminar posibles fallos de seguridad que pueden hacer vulnerable a la aplicación y llevar a cabo mejoras que puedan reducir los tiempos de respuesta y eficiencia en el uso de recursos o bien facilitar la comprensión del código para ayudar al proceso de mantenimiento.
+Este repositorio contiene una copia de todo el código y los recursos empleados para el microservicio de estadísticas usado para el proyecto. El objetivo de su creación es la realización de un análisis posterior a la fase de desarrollo para vislumbrar la calidad del código del servicio, eliminar posibles fallos de seguridad que pueden hacer vulnerable a la aplicación y llevar a cabo mejoras que reduzcan los tiempos de respuesta y eficiencia en el uso de recursos o bien facilitar la comprensión del código para ayudar al proceso de mantenimiento.
 Para realizar esta tarea se contará con la herramienta SonarCloud que ofrece una plataforma online de análisis de código fuente y automatiza la detección de errores, vulnerabilidades de seguridad y malas prácticas. 
 
 ## Integración de GitHub y SonarCloud
