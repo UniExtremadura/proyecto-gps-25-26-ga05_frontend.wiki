@@ -32,7 +32,8 @@ Los primeros _commits_ de la rama hija corresponden principalmente a tareas de *
 ## Errores solucionados
 ## Resultados obtenidos
 ## Incidencias resueltas
-Se han finalizados las siguientes incidencias:
+
+Se han **finalizado** las siguientes incidencias:
 * https://sonarcloud.io/project/issues?open=AZrjbksRY70eRiIXv7_j&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
 * https://sonarcloud.io/project/issues?open=AZrjbkxMY70eRiIXv7_7&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
 * https://sonarcloud.io/project/issues?open=AZrjbkxMY70eRiIXv7_5&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
@@ -61,3 +62,11 @@ Se han finalizados las siguientes incidencias:
 * https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_4&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
 * https://sonarcloud.io/project/issues?open=AZrjbkuNY70eRiIXv7_l&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
 * https://sonarcloud.io/project/issues?open=AZrjbkuNY70eRiIXv7_m&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+
+Se han considerado falsos positivos 5 incidencias ya que en Postgres se llaman VARCHAR y no VARCHAR2.
+Por lo tanto las incidencias que se han considerado **falsos positivos** son:
+* https://sonarcloud.io/project/issues?open=AZrjaz19P-kchxdAj7HX&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjaz19P-kchxdAj7HY&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjaz19P-kchxdAj7HZ&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjaz19P-kchxdAj7Ha&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjaz19P-kchxdAj7Hb&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
