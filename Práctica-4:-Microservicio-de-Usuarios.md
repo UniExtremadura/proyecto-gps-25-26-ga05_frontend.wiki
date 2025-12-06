@@ -43,7 +43,9 @@ Para garantizar una gestión ordenada y controlada de los errores encontrados en
 
 Los 4 errores principales que se han solucionado son:
 * **Ignorar errores de código**. En la mayoría del código ocurría este problema por lo que se arreglando todos los del código, lo que supuso arreglar un total de 23 incidencias. Se decanto por arreglar todas las incidencias de este tipo ya que eran incidencias de nivel alto por lo que se considero importante solucionar las mismas. El error que daba Sonar es el siguiente: 
-_Handle this error explicitly or document why it can be safely ignored(Functions should follow Go's explicit error handling patterns [godre:S8148](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8148&rule_key=godre%3AS8148))_. El _commit_ correspondiente a la solución de este error es 24094bc.
+_Handle this error explicitly or document why it can be safely ignored(Functions should follow Go's explicit error handling patterns [godre:S8148](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8148&rule_key=godre%3AS8148))_. El _commit_ correspondiente a la solución de estas incidencias es 3c49850.
+* **Importación en blanco**. Esta incidencia solo ocurría una vez y era de nivel bajo. Esta incidencia es debida a que faltaba un comentario explicativo de porque se incluye en el código la importación en blanco del fichero _connection.go_. El error que daba Sonar es el siguiente:
+_Add a comment explaining why this blank import is needed(Blank imports should be documented to explain their purpose [godre:S8184](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8184&rule_key=godre%3AS8184))_. El _commit_ relacionado a la solución de esta incidencia es 700e4bc.
 ## Resultados obtenidos
 
 Desde el análisis inicial, el proyecto presentaba un total de **42 incidencias**.
