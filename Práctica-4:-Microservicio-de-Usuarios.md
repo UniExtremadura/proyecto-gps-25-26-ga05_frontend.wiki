@@ -52,8 +52,8 @@ _Add a comment explaining why this blank import is needed(Blank imports should b
 _Remove this unnecessary variable declaration and use the expression directly in the condition(Variables in if short statements should be used beyond just the condition [godre:S8193](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8193&rule_key=godre%3AS8193))_. El _commit_ relacionado a la solución de esta incidencia es 78de4f1.
 
 * **Código duplicado**. De este tipo de incidencias se han solucionado las dos que existian en el código, es una incidencia de nivel alto. Esta incidencia es para usar variables en vez de repetir código en los mensajes de error. La incidencia que daba Sonar es la siguiente:
- * _Define a constant instead of duplicating this literal "ID de usuario inválido" 3 times(String literals should not be duplicated [go:S1192](https://sonarcloud.io/organizations/davidblanco04/rules?open=go%3AS1192&rule_key=go%3AS1192))_
- * _Define a constant instead of duplicating this literal "Usuario no encontrado" 4 times(String literals should not be duplicated [go:S1192](https://sonarcloud.io/organizations/davidblanco04/rules?open=go%3AS1192&rule_key=go%3AS1192))_
+  * _Define a constant instead of duplicating this literal "ID de usuario inválido" 3 times(String literals should not be duplicated [go:S1192](https://sonarcloud.io/organizations/davidblanco04/rules?open=go%3AS1192&rule_key=go%3AS1192))_
+  * _Define a constant instead of duplicating this literal "Usuario no encontrado" 4 times(String literals should not be duplicated [go:S1192](https://sonarcloud.io/organizations/davidblanco04/rules?open=go%3AS1192&rule_key=go%3AS1192))_
 El _commit_ relacionado a la solución de esta incidencia es 4fa1a99.
 
 ## Resultados obtenidos
