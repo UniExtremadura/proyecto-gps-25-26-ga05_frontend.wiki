@@ -29,6 +29,16 @@ Después de recrear el proyecto en entorno Linux, **las 42 incidencias volvieron
 
 Los primeros _commits_ de la rama hija corresponden principalmente a tareas de **configuración, ajuste del entorno y corrección de los errores detectados** durante este proceso. Una vez establecida la configuración adecuada, el análisis de SonarQube comenzó a funcionar de forma consistente.
 
+## Proceso seguido
+
+Para garantizar una gestión ordenada y controlada de los errores encontrados en el proyecto, se ha seguido siempre el mismo procedimiento:
+* Se crea una rama desde la rama **main**
+* Se cambia a la **rama del error**
+* Se soluciona el error
+* Se hace _commit_
+* Se cambia a la rama **main**
+* Se hace un merge **no fast forward** hacia la rama **main** con el error resuelto
+
 ## Errores solucionados
 ## Resultados obtenidos
 ## Incidencias resueltas
