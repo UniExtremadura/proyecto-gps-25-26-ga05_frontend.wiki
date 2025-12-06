@@ -32,3 +32,5 @@ Los primeros _commits_ de la rama hija corresponden principalmente a tareas de *
 ## Errores solucionados
 ## Resultados obtenidos
 ## Incidencias resueltas
+Se han finalizados las siguientes incidencias
+*https://sonarcloud.io/project/issues?issueStatuses=FIXED&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar&open=AZrjbksRY70eRiIXv7_j
