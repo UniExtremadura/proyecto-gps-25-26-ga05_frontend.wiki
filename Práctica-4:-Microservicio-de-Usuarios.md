@@ -43,7 +43,7 @@ Para garantizar una gestión ordenada y controlada de los errores encontrados en
 
 Los 4 errores principales que se han solucionado son:
 * **Ignorar errores de código**. En la mayoría del código ocurría este problema por lo que se arreglando todos los del código, lo que supuso arreglar un total de 23 incidencias. Se decanto por arreglar todas las incidencias de este tipo ya que eran incidencias de nivel alto por lo que se considero importante solucionar las mismas. El error que daba Sonar es el siguiente: 
-_Handle this error explicitly or document why it can be safely ignored(Functions should follow Go's explicit error handling patterns [godre:S8148]_(https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8148&rule_key=godre%3AS8148)). El _commit_ correspondiente a la solución de este error es 24094bc.
+_Handle this error explicitly or document why it can be safely ignored(Functions should follow Go's explicit error handling patterns [godre:S8148](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8148&rule_key=godre%3AS8148))_. El _commit_ correspondiente a la solución de este error es 24094bc.
 ## Resultados obtenidos
 
 Desde el análisis inicial, el proyecto presentaba un total de **42 incidencias**.
