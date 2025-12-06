@@ -87,7 +87,7 @@ Se han **finalizado** las siguientes incidencias:
 * https://sonarcloud.io/project/issues?open=AZrjbkuNY70eRiIXv7_l&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
 * https://sonarcloud.io/project/issues?open=AZrjbkuNY70eRiIXv7_m&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
 
-Se han considerado falsos positivos 5 incidencias ya que en Postgres se llaman VARCHAR y no VARCHAR2.
+Se han considerado falsos positivos 5 incidencias ya que en _Postgres_ se llaman **VARCHAR** y no **VARCHAR2**.
 Por lo tanto las incidencias que se han considerado **falsos positivos** son:
 * https://sonarcloud.io/project/issues?open=AZrjaz19P-kchxdAj7HX&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
 * https://sonarcloud.io/project/issues?open=AZrjaz19P-kchxdAj7HY&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
