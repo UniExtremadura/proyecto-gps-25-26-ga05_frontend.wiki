@@ -48,7 +48,7 @@ Tras el proceso de corrección realizado, se han solucionado **32 incidencias**,
 En la siguiente gráfica se muestra la evolución del número de incidencias corregidas durante los últimos tres días:
 <img width="753" height="702" alt="image" src="https://github.com/user-attachments/assets/a34538cc-186a-4bf8-8191-63fb51f9aa40" />
 
-En la siguiente imagen se puede ver un resumen general:
+El siguiente resumen global refleja el estado actual del análisis del repositorio, incluyendo métricas de calidad, seguridad, duplicación de código y mantenibilidad:
 <img width="1050" height="701" alt="image" src="https://github.com/user-attachments/assets/814ff9fa-9471-40ad-b03e-5c9b93af12a3" />
 
 Por último, se muestra un desglose visual del número de incidencias **resueltas**, **pendientes** y marcadas como **falsos positivos**:
