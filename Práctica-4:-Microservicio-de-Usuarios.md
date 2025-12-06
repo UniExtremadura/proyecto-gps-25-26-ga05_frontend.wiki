@@ -13,12 +13,14 @@ Para el desarrollo de esta práctica, cada uno de los integrantes del grupo ha i
 Concretamente, el alumno David Blanco Miranda (_Scrum Master_ del grupo de trabajo) se ha encargado de solucionar algunos de los aspectos problemáticos del Microservicio de Usuarios, realizando un fork del _[repositorio original](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_usuarios.git)_. 
 
 ## Problemas encontrados
-Al crear el repositorio, se cometió un error al no incluir el token de autenticación necesario para vincular correctamente GitHub con SonarQube.
-Como resultado, los primeros commits no fueron procesados por SonarQube, motivo por el cual no aparecen reflejados en los primeros análisis y no son detectados por la herramienta.
+Durante la creación del repositorio se cometió un error al no incluir el token de autenticación necesario para que GitHub y SonarQube trabajaran correctamente. Como consecuencia, los primeros commits no fueron procesados por SonarQube y no aparecían reflejados en los análisis de calidad.
+Este es el motivo por el que en el historial inicial del repositorio existen commits que no están asociados a ningún análisis de SonarQube.
 
-El primer análisis mostraba 42 incidencias,
+Una vez añadido el token correctamente, el sistema comenzó a funcionar, pero surgió un nuevo problema:
 
-mientras que los análisis posteriores solo detectaban 11.
+* El primer análisis mostraba 42 incidencias,
+
+* mientras que los análisis posteriores solo detectaban 11.
 
 Tras revisar la configuración con la ayuda del profesor, se identificó la causa del problema:
 el proyecto en SonarQube se había creado en Windows en lugar de Linux, provocando inconsistencias en la detección de errores.
