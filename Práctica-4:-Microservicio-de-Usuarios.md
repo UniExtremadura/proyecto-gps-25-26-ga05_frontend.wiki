@@ -43,18 +43,17 @@ Para garantizar una gestión ordenada y controlada de los errores encontrados en
 
 Los 4 errores principales que se han solucionado son:
 * **Ignorar errores de código**. En la mayoría del código ocurría este problema por lo que se arreglando todos los del código, lo que supuso arreglar un total de 23 incidencias. Se decanto por arreglar todas las incidencias de este tipo ya que eran incidencias de nivel alto por lo que se considero importante solucionar las mismas. La incidencia que daba Sonar es la siguiente: 
-_Handle this error explicitly or document why it can be safely ignored(Functions should follow Go's explicit error handling patterns [godre:S8148](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8148&rule_key=godre%3AS8148))_. El _commit_ correspondiente a la solución de estas incidencias es 3c49850.
+_Handle this error explicitly or document why it can be safely ignored(Functions should follow Go's explicit error handling patterns [godre:S8148](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8148&rule_key=godre%3AS8148))_. El _commit_ correspondiente a la solución de estas incidencias es `3c49850`.
 
 * **Importación en blanco**. Esta incidencia solo ocurría una vez y era de nivel bajo. Esta incidencia es debida a que faltaba un comentario explicativo de porque se incluye en el código la importación en blanco del fichero _connection.go_. La incidencia que daba Sonar es la siguiente:
-_Add a comment explaining why this blank import is needed(Blank imports should be documented to explain their purpose [godre:S8184](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8184&rule_key=godre%3AS8184))_. El _commit_ relacionado a la solución de esta incidencia es 700e4bc.
+_Add a comment explaining why this blank import is needed(Blank imports should be documented to explain their purpose [godre:S8184](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8184&rule_key=godre%3AS8184))_. El _commit_ relacionado a la solución de esta incidencia es `700e4bc`.
 
 * **Eliminar variables inncesarias**. De este tipo de incidencias se han solucionado las dos que existian en el código, es una incidencia de nivel bajo. Esta incidencia es para evitar variables y usar directamente la expresión en el código ya que no se repite varias veces la expresión. La incidencia que daba Sonar es la siguiente:
-_Remove this unnecessary variable declaration and use the expression directly in the condition(Variables in if short statements should be used beyond just the condition [godre:S8193](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8193&rule_key=godre%3AS8193))_. El _commit_ relacionado a la solución de esta incidencia es 78de4f1.
+_Remove this unnecessary variable declaration and use the expression directly in the condition(Variables in if short statements should be used beyond just the condition [godre:S8193](https://sonarcloud.io/organizations/davidblanco04/rules?open=godre%3AS8193&rule_key=godre%3AS8193))_. El _commit_ relacionado a la solución de esta incidencia es `78de4f1`.
 
-* **Código duplicado**. De este tipo de incidencias se han solucionado las dos que existian en el código, es una incidencia de nivel alto. Esta incidencia es para usar variables en vez de repetir código en los mensajes de error. La incidencia que daba Sonar es la siguiente:
+* **Código duplicado**. De este tipo de incidencias se han solucionado las dos que existían en el código, es una incidencia de nivel alto. Esta incidencia es para usar variables en vez de repetir código en los mensajes de error. El _commit_ relacionado a la solución de esta incidencia es `4fa1a99`. La incidencia que daba Sonar es la siguiente:
   * _Define a constant instead of duplicating this literal "ID de usuario inválido" 3 times(String literals should not be duplicated [go:S1192](https://sonarcloud.io/organizations/davidblanco04/rules?open=go%3AS1192&rule_key=go%3AS1192))_
   * _Define a constant instead of duplicating this literal "Usuario no encontrado" 4 times(String literals should not be duplicated [go:S1192](https://sonarcloud.io/organizations/davidblanco04/rules?open=go%3AS1192&rule_key=go%3AS1192))_
-El _commit_ relacionado a la solución de esta incidencia es 4fa1a99.
 
 ## Resultados obtenidos
 
