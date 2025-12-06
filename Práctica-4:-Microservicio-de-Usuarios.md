@@ -32,5 +32,32 @@ Los primeros _commits_ de la rama hija corresponden principalmente a tareas de *
 ## Errores solucionados
 ## Resultados obtenidos
 ## Incidencias resueltas
-Se han finalizados las siguientes incidencias
+Se han finalizados las siguientes incidencias:
 * https://sonarcloud.io/project/issues?open=AZrjbksRY70eRiIXv7_j&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkxMY70eRiIXv7_7&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkxMY70eRiIXv7_5&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkxMY70eRiIXv7_8&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkxMY70eRiIXv7_6&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkxMY70eRiIXv7_9&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkulY70eRiIXv7_n&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjaz4fP-kchxdAj7He&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjaz4fP-kchxdAj7Hf&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_o&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_p&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_q&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_r&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_s&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_t&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_u&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_v&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_w&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_x&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_y&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_z&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_0&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_1&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_2&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_3&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkw7Y70eRiIXv7_4&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkuNY70eRiIXv7_l&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
+* https://sonarcloud.io/project/issues?open=AZrjbkuNY70eRiIXv7_m&id=DavidBlanco04_proyecto-gps-25-26-ga05_usuarios_Sonar
