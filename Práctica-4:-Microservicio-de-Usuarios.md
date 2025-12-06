@@ -13,21 +13,21 @@ Para el desarrollo de esta práctica, cada uno de los integrantes del grupo ha i
 Concretamente, el alumno David Blanco Miranda (_Scrum Master_ del grupo de trabajo) se ha encargado de solucionar algunos de los aspectos problemáticos del Microservicio de Usuarios, realizando un fork del _[repositorio original](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_usuarios.git)_. 
 
 ## Problemas encontrados
-Durante la creación del repositorio se cometió un error al no incluir el token de autenticación necesario para que GitHub y SonarQube trabajaran correctamente. Como consecuencia, los primeros commits no fueron procesados por SonarQube y no aparecían reflejados en los análisis de calidad.
-Este es el motivo por el que en el historial inicial del repositorio existen commits que no están asociados a ningún análisis de SonarQube.
+Durante la creación del repositorio se cometió un error al **no incluir el token de autenticación** necesario para que GitHub y SonarQube trabajaran correctamente. Como consecuencia, los primeros _commits_ no fueron procesados por SonarQube y no aparecían reflejados en los análisis de calidad.
+Este es el motivo por el que en el historial inicial del repositorio existen _commits_ que no están asociados a ningún análisis de SonarQube.
 
 Una vez añadido el token correctamente, el sistema comenzó a funcionar, pero surgió un nuevo problema:
 
-* El primer análisis mostraba 42 incidencias,
+* El primer análisis mostraba **42 incidencias**.
 
-* mientras que los análisis posteriores solo detectaban 11.
+* Los análisis posteriores solo detectaban **11**.
 
 Tras revisar la configuración con la ayuda del profesor, se identificó la causa del problema:
-el proyecto en SonarQube se había creado en Windows en lugar de Linux, provocando inconsistencias en la detección de errores.
+el proyecto en SonarQube se había creado en **Windows** en lugar de **Linux**, provocando inconsistencias en la detección de errores.
 
-Después de recrear el proyecto en entorno Linux, las 42 incidencias volvieron a aparecer, coincidiendo con el análisis original.
+Después de recrear el proyecto en entorno Linux, **las 42 incidencias volvieron a aparecer**, coincidiendo con el análisis original.
 
-Los primeros commits de la rama hija corresponden principalmente a tareas de configuración, ajuste del entorno y corrección de los errores detectados durante este proceso. Una vez establecida la configuración adecuada, el análisis de SonarQube comenzó a funcionar de forma consistente.
+Los primeros _commits_ de la rama hija corresponden principalmente a tareas de **configuración, ajuste del entorno y corrección de los errores detectados** durante este proceso. Una vez establecida la configuración adecuada, el análisis de SonarQube comenzó a funcionar de forma consistente.
 
 ## Errores solucionados
 ## Resultados obtenidos
