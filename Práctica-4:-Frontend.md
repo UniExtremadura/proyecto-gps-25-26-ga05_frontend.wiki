@@ -12,7 +12,7 @@ Para el desarrollo de esta práctica, cada uno de los integrantes del grupo ha i
 
 Concretamente, el alumno Pablo Fernández Rollán (_Dev_ del grupo de trabajo) se ha encargado de solucionar algunos de los aspectos problemáticos del Frontend, realizando un _[fork del repositorio original](https://github.com/Pxbloo/proyecto-gps-25-26-ga05_frontend)_.
 
-### Detalles de la Práctica
+## Detalles de la Práctica
 
 * _[Repositorio Git Público](https://github.com/Pxbloo/proyecto-gps-25-26-ga05_frontend)_
 
