@@ -129,7 +129,7 @@ Los siguientes requisitos tienen una relación entre sí:
 * **HU 14 -> HU 31 -> HU 39:** Flujo básico de la funcionalidad de foro.
 * **HU 12 -> HU 43 -> HU 44:** Sistema de noticias completo.
 
-##Planning Poker y paso de puntos de historias a horas
+## Planning Poker y paso de puntos de historias a horas
 
 En este apartado se describe el procedimiento seguido por el equipo para estimar el esfuerzo de las distintas historias de usuario mediante la técnica **Planning Poker**. La dinámica se realizó en clase con todos los integrantes del grupo. Cada persona anotó en un papel su valoración de puntos de historia para evitar influir en las estimaciones del resto y favorecer una decisión independiente.
 
