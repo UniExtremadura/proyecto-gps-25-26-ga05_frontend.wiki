@@ -54,18 +54,7 @@ Nuestro proceso de desarrollo seguirá un flujo semana a semana, aprovechando lo
 
 El siguiente diagrama representa la secuencialidad de nuestro proceso de desarrollo semanal. Se muestra el flujo completo de actividades definido en nuestro marco Scrum adaptado, desde la revisión del backlog al inicio de cada semana hasta el cierre del sprint, incluyendo reuniones clave, integración, pruebas y mejora continua. El diagrama refleja de forma visual cómo se repiten estas actividades de manera cíclica en cada sprint y cómo se conectan entre sí para asegurar un desarrollo organizado y eficaz.
 
-flowchart TD
-    A[Inicio de la semana - Miercoles] --> B[Revision del Product Backlog y seleccion de historias]
-    B --> C[Sprint Planning - Asignacion de tareas]
-    C --> D[Desarrollo de tareas]
-    D --> E[Daily Meetings - Lunes y Viernes]
-    E --> F[Seguimiento y redistribucion si hay bloqueos]
-    F --> G[Integracion continua]
-    G --> H[Pruebas y control de calidad]
-    H --> I[Sprint Review]
-    I --> J[Sprint Retrospective]
-    J --> K[Refinamiento del Backlog - Grooming]
-    K --> A
+<img width="270" height="983" alt="Untitled diagram-2025-12-10-100029" src="https://github.com/user-attachments/assets/f09d0f2f-4945-4426-80fa-75d682f2a839" />
 
 
 
