@@ -11,6 +11,8 @@ Para desarrollar la planificación, se ha utilizado el software gratuito [Projec
 * `SPRINTS.pod`: Este archivo contiene todas las historias de usuario organizadas bajo los sprints _SPR1_, _SPR2_ y _SPR3_. Incluye además la duración estimada de cada historia y sus responsables, pero la estimación temporal solamente se hace a nivel de semana (la duración de cada sprint). Se incluyen también las dependencias entre historias de usuario.
 * `ZOOM_SPR1.pod`: Este archivo contiene una vista detallada del desarrollo de las historias de usuario del primer sprint. Desarrolla todos los aspectos relevantes de las historias y las tareas que las componen: duración, fecha concreta y responsable. Se incluyen también las dependencias entre historias de usuario.
 
+La asignación de recursos se ha realizado considerando la capacidad diaria máxima de cada miembro del equipo, garantizando que ninguna persona exceda sus horas disponibles y evitando así situaciones de sobrecarga.
+
 
 ## Cálculo del coste del proyecto
 
