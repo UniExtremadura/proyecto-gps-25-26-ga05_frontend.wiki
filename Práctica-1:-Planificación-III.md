@@ -4,6 +4,15 @@
 > [Acta 2](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-2%C2%AA-sesi%C3%B3n)
 > [Acta 3](https://github.com/UniExtremadura/proyecto-gps-25-26-ga05_frontend/wiki/Actas-de-las-Pr%C3%A1cticas#acta-3%C2%AA-sesi%C3%B3n)
 
+## Aceptación de requisitos
+Se considera un requisito apto para su desarrollo cuando:
+* Está claramente definido, sin ambigüedades y con un alcance comprensible para todas las partes
+* Responde a una necesidad real del usuario o del negocio, y su propósito está justificado
+* Es factible técnica y funcionalmente, confirmando que puede desarrollarse con los recursos, tecnologías y tiempos disponibles.
+* Tiene criterios de éxito identificables, aunque aún no se hayan convertido en criterios de aceptación formales
+* Está alineado con los objetivos del proyecto y no contradice otros requisitos existentes
+* Ha sido validado y aprobado por los stakeholders relevantes para avanzar a la fase de redacción de historias de usuario.
+
 ## Definición de las historias de usuario
 
 Para la definición de las historias, usamos la plantilla típica:
