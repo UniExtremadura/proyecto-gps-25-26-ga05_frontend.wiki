@@ -138,6 +138,13 @@ Los siguientes requisitos tienen una relación entre sí:
 * **HU 14 -> HU 31 -> HU 39:** Flujo básico de la funcionalidad de foro.
 * **HU 12 -> HU 43 -> HU 44:** Sistema de noticias completo.
 
+## Diagrama de dependencias entre historias de usuario
+
+Este diagrama muestra las dependencias funcionales entre las historias de usuario. Algunas funcionalidades requieren que otras existan previamente, como el registro antes de comprar o personalizar contenido, la búsqueda antes de aplicar filtros, o la creación de perfil de artista antes de publicar y gestionar álbumes. También se representan flujos completos, como el sistema de noticias o la comunidad de artistas, lo que facilita identificar qué historias deben implementarse primero para asegurar un desarrollo coherente y progresivo del sistema.
+
+<img width="1383" height="252" alt="Untitled diagram-2025-12-10-101457" src="https://github.com/user-attachments/assets/8af853cd-260a-4f27-b26b-1b3f0733bc6d" />
+
+
 ## Planning Poker y paso de puntos de historias a horas
 
 En este apartado se describe el procedimiento seguido por el equipo para estimar el esfuerzo de las distintas historias de usuario mediante la técnica **Planning Poker**. La dinámica se realizó en clase con todos los integrantes del grupo. Cada persona anotó en un papel su valoración de puntos de historia para evitar influir en las estimaciones del resto y favorecer una decisión independiente.
