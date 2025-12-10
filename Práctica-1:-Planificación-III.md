@@ -129,6 +129,24 @@ Los siguientes requisitos tienen una relación entre sí:
 * **HU 14 -> HU 31 -> HU 39:** Flujo básico de la funcionalidad de foro.
 * **HU 12 -> HU 43 -> HU 44:** Sistema de noticias completo.
 
+##Planning Poker y paso de puntos de historias a horas
+
+En este apartado se describe el procedimiento seguido por el equipo para estimar el esfuerzo de las distintas historias de usuario mediante la técnica **Planning Poker**. La dinámica se realizó en clase con todos los integrantes del grupo. Cada persona anotó en un papel su valoración de puntos de historia para evitar influir en las estimaciones del resto y favorecer una decisión independiente.
+
+Una vez reveladas todas las estimaciones para cada historia, se discutieron aquellas que mostraban mayor dispersión hasta llegar a un consenso. Tras completar el proceso para todas las historias de usuario, el equipo acordó la siguiente equivalencia entre puntos de historia y horas aproximadas de trabajo:
+
+* 1/2 -> **Menos de 1 hora**
+* 1 -> **1 hora**
+* 2 -> **Entre 2 y 3 horas**
+* 3 -> **Entre 3 y 4 horas**
+* 5 -> **Entre 4 y 5 horas**
+* 8 -> **Entre 5 y 7 horas**
+* 13 -> **Mas de 7 horas**
+
+Esta conversión se estableció teniendo en cuenta la complejidad relativa que representan los puntos de historia, la experiencia previa del equipo y el tiempo estimado que suele requerir cada tipo de tarea en nuestro proyecto. Aunque los puntos de historia no buscan medir tiempo de forma directa, esta tabla permitió facilitar la planificación del sprint y prever la carga de trabajo de manera más realista.
+
+Además, el equipo asumió que estas estimaciones podrían ajustarse en sprints futuros si se observaban desviaciones significativas entre las horas previstas y las horas reales invertidas, manteniendo así un proceso de mejora continua en la estimación.
+
 ## Priorización y Estimación de Requisitos. Estimación del proyecto
 
 Para la priorizar las historias de usuario, se ha seguido la métrica _MoSCoW_:
