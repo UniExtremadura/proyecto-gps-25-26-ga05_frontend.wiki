@@ -51,6 +51,11 @@ Nuestro proceso de desarrollo seguirá un flujo semana a semana, aprovechando lo
   * Se aplican mejoras en la organización, comunicación o reparto de tareas según los acuerdos iniciales del equipo.
 
 ## Diagrama semanal del proceso de desarrollo
+
+El siguiente diagrama representa la secuencialidad de nuestro proceso de desarrollo semanal. Se muestra el flujo completo de actividades definido en nuestro marco Scrum adaptado, desde la revisión del backlog al inicio de cada semana hasta el cierre del sprint, incluyendo reuniones clave, integración, pruebas y mejora continua. El diagrama refleja de forma visual cómo se repiten estas actividades de manera cíclica en cada sprint y cómo se conectan entre sí para asegurar un desarrollo organizado y eficaz.
+
+flowchart TD
+
 A[Inicio de la semana<br>(Miércoles)] --> B[Revisión del Product Backlog<br>y selección de historias]
 B --> C[Sprint Planning<br>Asignación de tareas según roles y disponibilidad]
 
@@ -66,6 +71,7 @@ I --> J[Sprint Retrospective<br>Identificación de mejoras]
 
 J --> K[Refinamiento del Backlog<br>(Sprint Grooming)]
 K --> A
+
 ## Cálculo del esfuerzo del equipo
 Esta tabla contiene las horas-esfuerzo disponibles diarias. El cálculo es realizado restando la media diaria de las horas usadas en otros proyectos, para tiempo personal y en actividades relativas a la metodología SCRUM.
 
