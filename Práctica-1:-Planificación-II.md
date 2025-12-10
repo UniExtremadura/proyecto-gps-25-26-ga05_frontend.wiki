@@ -18,6 +18,7 @@ Para desarrollar nuestro trabajo emplearemos la metodología Scrum, adaptada a n
 * _Daily Standups:_ Reuniones cortas de 15 minutos (acordamos los lunes y los viernes), para contar qué se ha hecho, qué problemas han surgido y qué toca hacer a continuación.
 * _Sprint Planning:_ Al inicio de cada sprint, se planificarán las tareas a realizar, asignando responsabilidades a cada rol. Las decisiones se tomarán en conjunto, aunque se le dará mayor peso a la visión del integrante cuyo rol corresponda con la tarea pertinente.
 * _Sprint Review y Sprint Retrospective:_ Al final de cada sprint, se presentarán los avances al Product Owner y al resto del equipo, incluyendo comentarios y observaciones que puedan surgir durante las sesiones de laboratorio. Esto permitirá medir el progreso y validar que se cumplen los objetivos de cada sprint. También contaremos con feedback por parte de los profesores, lo que nos dará una visión más realista de nuestro avance.
+* _Sprint Grooming:_ durante el desarrollo de esta actividad, cuya estimación será de 30 minutos, se realizará un análisis a largo plazo de las tareas que se escogerán del Product Backlog para los futuros Sprints. Esta planificación permitirá preparar el terreno y asegurar que el Sprint Planning sea más eficiente y productivo, reducir riesgos y mantener la calidad del producto.
 
 **Justificación de la metodología:**
 
