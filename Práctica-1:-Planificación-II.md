@@ -68,3 +68,8 @@ Esta tabla contiene las horas-esfuerzo disponibles diarias. El cálculo es reali
 | David | _13_ | _8_ | _2_ | _1,5_ | _1,5_ |
 | Pablo | _13_ | _8_ | _2_ | _1,5_ | _1,5_ |
 | Adrián | _13_ | _7,5_ | _2,5_ | _1,5_ | _1,5_ |
+
+## Aprovechamiento del tiempo y los recursos
+Dado que se dispone del material técnico necesario no es necesario entrar en detalle sobre el uso de los recursos pero si sobre la distribución del tiempo. Se estima que la planificación y realizar la documentación abarcarán semanalmente 3 horas cada uno. El resto del tiempo se dedicará al desarrollo del proyecto. A continuación, se mostrará una gráfica con el porcentaje de tiempos estimado contando de un total de 42,5 horas semanales (8,5h de los integrantes x 5 días a la semana):
+
+<img width="752" height="452" alt="image" src="https://github.com/user-attachments/assets/664959d0-d682-4170-b7ba-93636af58304" />
