@@ -15,6 +15,19 @@ Para el desarrollo de esta práctica, el alumno Adrián Benítez Merino (_Tech L
 
 ## Configuración de _Grafana Cloud_
 
+Se creó una cuenta gratuita en **Grafana Cloud** para alojar las métricas en tiempo real. El proceso incluyó:
+
+1. Creación de cuenta y espacio de trabajo en Grafana Cloud.
+2. Configuración de _Hosted Prometheus Metrics_ para recibir datos y generación del API Token.
+3. Configuración de `remote_write` desde Prometheus local hacia _Grafana Cloud_.
+
+## ¿Qué es Prometheus y cómo funciona?
+
+**Prometheus** es un sistema de monitoreo y alerta de código abierto, diseñado específicamente para aplicaciones en contenedores y microservicios.
+
+Prometheus opera bajo un modelo de extracción, donde periódicamente "scrapea" métricas de los endpoints HTTP expuestos por las aplicaciones. Cada microservicio debe exponer un endpoint `/metrics` que devuelve datos en formato texto plano legible por Prometheus. Estas métricas se almacenan como **series temporales con etiquetas**, que permiten filtrar y agregar datos.
+
+
 ## Preparación del proyecto base
 
 ## Dashboard resultante
